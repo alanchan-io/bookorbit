@@ -1,0 +1,5885 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: bookorbit.koplugin\n"
+"Report-Msgid-Bugs-To: https://github.com/bookorbit/bookorbit/issues\n"
+"POT-Creation-Date: 2026-12-25 04:32+0000\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: _meta.lua
+msgid "BookOrbit Sync"
+msgstr "BookOrbit 同步"
+
+#: _meta.lua
+msgid "Browse and download your BookOrbit library from KOReader, then synchronize reading progress, book status, ratings, reading statistics and highlights to BookOrbit. Highlights sync two ways: notes, edits and deletions made in the BookOrbit web reader appear on this device and vice versa."
+msgstr "從 KOReader 瀏覽和下載你的 BookOrbit 書庫，再將閱讀進度、書籍狀態、評分、閱讀統計和劃線同步到 BookOrbit。劃線可雙向同步：在 BookOrbit 網頁閱讀器中的筆記、編輯和刪除會出現在此裝置，反之亦然。"
+
+#: bookorbit_activity.lua
+msgid "Synced your library"
+msgstr "已同步你的書庫"
+
+#: bookorbit_activity.lua
+msgid "Synced this book"
+msgstr "已同步這本書"
+
+#: bookorbit_activity.lua
+msgid "Sent reading progress"
+msgstr "已傳送閱讀進度"
+
+#: bookorbit_activity.lua
+msgid "Pulled reading progress"
+msgstr "已取得閱讀進度"
+
+#: bookorbit_activity.lua
+msgid "Connection test passed"
+msgstr "連線測試通過"
+
+#: bookorbit_activity.lua
+msgid "Skipped a book not in BookOrbit"
+msgstr "已略過一本不在 BookOrbit 中的書"
+
+#: bookorbit_activity.lua
+msgid "Library sync failed"
+msgstr "書庫同步失敗"
+
+#: bookorbit_activity.lua
+msgid "Book sync failed"
+msgstr "書籍同步失敗"
+
+#: bookorbit_activity.lua
+msgid "Could not send progress"
+msgstr "無法傳送進度"
+
+#: bookorbit_activity.lua
+msgid "Could not pull progress"
+msgstr "無法取得進度"
+
+#: bookorbit_activity.lua
+msgid "Could not match the open book"
+msgstr "無法配對開啟中的書"
+
+#: bookorbit_activity.lua
+msgid "Changes are waiting to send"
+msgstr "有變更等待傳送"
+
+#: bookorbit_activity.lua
+msgid "Connection test failed"
+msgstr "連線測試失敗"
+
+#: bookorbit_activity.lua
+msgid "Update check failed"
+msgstr "更新檢查失敗"
+
+#: bookorbit_activity.lua
+msgid "Highlight sync needs attention"
+msgstr "劃線同步需要注意"
+
+#: bookorbit_activity.lua
+msgid "login failed"
+msgstr "登入失敗"
+
+#: bookorbit_activity.lua
+msgid "server not reachable"
+msgstr "無法連上伺服器"
+
+#: bookorbit_activity.lua
+msgid "server request failed"
+msgstr "伺服器要求失敗"
+
+#: bookorbit_activity.lua
+msgid "invalid server response"
+msgstr "伺服器回應無效"
+
+#: bookorbit_activity.lua
+msgid "server update required"
+msgstr "需要更新伺服器"
+
+#: bookorbit_activity.lua
+msgid "request too large"
+msgstr "要求過大"
+
+#: bookorbit_activity.lua
+msgid "background request interrupted"
+msgstr "背景要求已中斷"
+
+#: bookorbit_activity.lua
+msgid "partial sync failure"
+msgstr "部分同步失敗"
+
+#: bookorbit_activity.lua
+msgid "lifecycle sync could not be saved"
+msgstr "無法儲存生命週期同步"
+
+#: bookorbit_activity.lua
+msgid "the connection timed out"
+msgstr "連線逾時"
+
+#: bookorbit_activity.lua
+msgid "the connection closed unexpectedly"
+msgstr "連線意外中斷"
+
+#: bookorbit_activity.lua
+msgid "Could not verify the server certificate. Check the server address, certificate and device clock."
+msgstr "無法驗證伺服器憑證。請檢查伺服器位址、憑證和裝置時鐘。"
+
+#: bookorbit_activity.lua
+msgid "the server redirected to an unsafe address"
+msgstr "伺服器重新導向到不安全的位址"
+
+#: bookorbit_activity.lua
+msgid "server error %1"
+msgstr "伺服器錯誤 %1"
+
+#: bookorbit_activity.lua bookorbit_status_page.lua
+msgid "unknown error"
+msgstr "未知錯誤"
+
+#: bookorbit_activity.lua
+msgid "%1 reading events, %2 highlights uploaded"
+msgstr "%1 個閱讀事件、%2 個劃線已上傳"
+
+#: bookorbit_activity.lua
+msgid "%1 books, %2 reading events, %3 highlights"
+msgstr "%1 本書、%2 個閱讀事件、%3 個劃線"
+
+#. TRANSLATORS: two sentences of a sync summary; %1 is the first, %2 the second.
+#: bookorbit_activity.lua
+msgid "%1. %2"
+msgstr "%1。%2"
+
+#: bookorbit_activity.lua bookorbit_sweep.lua
+msgid "1 book needs to be opened and synced once to recover its reading history."
+msgid_plural "%1 books need to be opened and synced once to recover their reading history."
+msgstr[0] "有 %1 本書需要開啟並同步一次，以復原閱讀紀錄。"
+
+#: bookorbit_activity.lua
+msgid "Progress pushed"
+msgstr "進度已推送"
+
+#: bookorbit_activity.lua
+msgid "Progress pulled"
+msgstr "進度已取得"
+
+#: bookorbit_activity.lua
+msgid "Connection test succeeded"
+msgstr "連線測試成功"
+
+#: bookorbit_activity.lua
+msgid "Highlights: %1 sent, %2 received"
+msgstr "劃線：已傳送 %1 個，已接收 %2 個"
+
+#: bookorbit_activity.lua bookorbit_menu_sheet.lua
+msgid "Sync failed"
+msgstr "同步失敗"
+
+#. TRANSLATORS: weekday, day of the month, then the month as it reads inside a date.
+#: bookorbit_board_data.lua
+msgid "%1, %2 %3"
+msgstr "%1，%2 %3"
+
+#: bookorbit_board_data.lua
+msgid "Good morning"
+msgstr "早安"
+
+#: bookorbit_board_data.lua
+msgid "Good afternoon"
+msgstr "午安"
+
+#: bookorbit_board_data.lua
+msgid "Good evening"
+msgstr "晚安"
+
+#: bookorbit_board_data.lua
+msgid "Good morning, %1"
+msgstr "早安，%1"
+
+#: bookorbit_board_data.lua
+msgid "Good afternoon, %1"
+msgstr "午安，%1"
+
+#: bookorbit_board_data.lua
+msgid "Good evening, %1"
+msgstr "晚安，%1"
+
+#. TRANSLATORS: minutes, abbreviated.
+#: bookorbit_board_data.lua bookorbit_board_widgets.lua
+#: bookorbit_catalog_util.lua bookorbit_detail_data.lua
+msgid "%1 min"
+msgstr "%1 分鐘"
+
+#. TRANSLATORS: hours, abbreviated.
+#: bookorbit_board_data.lua bookorbit_board_decor.lua
+#: bookorbit_board_widgets.lua bookorbit_catalog_util.lua
+#: bookorbit_detail_data.lua
+msgid "%1 h"
+msgstr "%1 小時"
+
+#. TRANSLATORS: hours and minutes, abbreviated.
+#: bookorbit_board_data.lua bookorbit_catalog_util.lua
+#: bookorbit_detail_data.lua
+msgid "%1 h %2 min"
+msgstr "%1 小時 %2 分鐘"
+
+#. TRANSLATORS: minutes in the shortest form, for small tiles (5m).
+#: bookorbit_board_data.lua bookorbit_detail_data.lua
+msgid "%1m"
+msgstr "%1分"
+
+#. TRANSLATORS: hours in the shortest form, for small tiles (2h).
+#: bookorbit_board_data.lua bookorbit_detail_data.lua
+msgid "%1h"
+msgstr "%1時"
+
+#. TRANSLATORS: hours and minutes in the shortest form, for small tiles (2h 5m).
+#: bookorbit_board_data.lua bookorbit_detail_data.lua
+msgid "%1h %2m"
+msgstr "%1時%2分"
+
+#: bookorbit_board_data.lua bookorbit_catalog_util.lua bookorbit_menu_ui.lua
+msgid "just now"
+msgstr "剛剛"
+
+#: bookorbit_board_data.lua bookorbit_catalog_util.lua bookorbit_menu_ui.lua
+msgid "%1 min ago"
+msgstr "%1 分鐘前"
+
+#: bookorbit_board_data.lua bookorbit_catalog_util.lua bookorbit_menu_ui.lua
+msgid "%1 h ago"
+msgstr "%1 小時前"
+
+#: bookorbit_board_data.lua bookorbit_catalog_util.lua bookorbit_menu_ui.lua
+msgid "yesterday"
+msgstr "昨天"
+
+#. TRANSLATORS: %1 is the month as it reads inside a date, %2 the year.
+#: bookorbit_board_data.lua
+msgid "Early %1 %2"
+msgstr "%1年%2初"
+
+#: bookorbit_board_data.lua
+msgid "Mid %1 %2"
+msgstr "%1年%2中"
+
+#: bookorbit_board_data.lua
+msgid "Late %1 %2"
+msgstr "%1年%2末"
+
+#. TRANSLATORS: %1 is the short month on its own (as in a calendar), %2 the year.
+#: bookorbit_board_data.lua
+msgctxt "Month and year"
+msgid "%1 %2"
+msgstr "%1年%2"
+
+#: bookorbit_board_data.lua
+msgid "<1%"
+msgstr "<1%"
+
+#: bookorbit_board_data.lua bookorbit_board_edit.lua
+#: bookorbit_board_widgets.lua bookorbit_catalog_lists.lua
+#: bookorbit_detail_view.lua
+msgid "Today"
+msgstr "今天"
+
+#: bookorbit_board_data.lua
+msgid "Tomorrow"
+msgstr "明天"
+
+#. TRANSLATORS: %1 is the day of the month, %2 the short month as it reads inside a date.
+#: bookorbit_board_data.lua bookorbit_detail_data.lua
+msgctxt "Day and month"
+msgid "%1 %2"
+msgstr "%2月%1日"
+
+#: bookorbit_board_data.lua
+msgid "New moon"
+msgstr "新月"
+
+#: bookorbit_board_data.lua
+msgid "Waxing crescent"
+msgstr "眉月"
+
+#: bookorbit_board_data.lua
+msgid "First quarter"
+msgstr "上弦月"
+
+#: bookorbit_board_data.lua
+msgid "Waxing gibbous"
+msgstr "盈凸月"
+
+#: bookorbit_board_data.lua
+msgid "Full moon"
+msgstr "滿月"
+
+#: bookorbit_board_data.lua
+msgid "Waning gibbous"
+msgstr "虧凸月"
+
+#: bookorbit_board_data.lua
+msgid "Last quarter"
+msgstr "下弦月"
+
+#: bookorbit_board_data.lua
+msgid "Waning crescent"
+msgstr "殘月"
+
+#: bookorbit_board_data.lua
+msgid "Full moon %1 %2 %3"
+msgstr "滿月 %1 %2 %3"
+
+#: bookorbit_board_data.lua
+msgid "New moon %1 %2 %3"
+msgstr "新月 %1 %2 %3"
+
+#: bookorbit_board_data.lua
+msgid "Ampersand"
+msgstr "& 符號"
+
+#: bookorbit_board_data.lua
+msgid "Book, to write"
+msgstr "書，書寫"
+
+#: bookorbit_board_data.lua
+msgid "Pilcrow"
+msgstr "段落符號"
+
+#: bookorbit_board_data.lua
+msgid "Ain"
+msgstr "Ain"
+
+#: bookorbit_board_data.lua
+msgid "Sharp s"
+msgstr "ß（sharp s）"
+
+#: bookorbit_board_data.lua
+msgid "Ka"
+msgstr "Ka"
+
+#: bookorbit_board_data.lua
+msgid "Section sign"
+msgstr "章節符號"
+
+#: bookorbit_board_data.lua
+msgctxt "Glyph meaning"
+msgid "To read"
+msgstr "閱讀"
+
+#: bookorbit_board_data.lua
+msgid "A, in Bengali"
+msgstr "孟加拉文的 A"
+
+#: bookorbit_board_data.lua
+msgid "At sign"
+msgstr "@ 符號"
+
+#: bookorbit_board_data.lua
+msgid "Alef"
+msgstr "Alef"
+
+#: bookorbit_board_data.lua
+msgid "Eth"
+msgstr "Eth"
+
+#: bookorbit_board_data.lua
+msgid "Writing"
+msgstr "書寫"
+
+#: bookorbit_board_data.lua
+msgid "Omega"
+msgstr "Omega"
+
+#: bookorbit_board_data.lua
+msgid "Zhe"
+msgstr "Zhe"
+
+#: bookorbit_board_data.lua
+msgid "Long s"
+msgstr "長 s"
+
+#: bookorbit_board_data.lua
+msgid "About a day to go"
+msgstr "大約還有一天"
+
+#: bookorbit_board_data.lua
+msgid "About 1 day to go"
+msgid_plural "About %1 days to go"
+msgstr[0] "大約還有 %1 天"
+
+#: bookorbit_board_data.lua
+msgid "About 1 week to go"
+msgid_plural "About %1 weeks to go"
+msgstr[0] "大約還有 %1 週"
+
+#: bookorbit_board_data.lua
+msgid "About 1 month to go"
+msgid_plural "About %1 months to go"
+msgstr[0] "大約還有 %1 個月"
+
+#: bookorbit_board_data.lua
+msgid "Earned today"
+msgstr "今天獲得"
+
+#: bookorbit_board_data.lua
+msgid "Earned yesterday"
+msgstr "昨天獲得"
+
+#: bookorbit_board_data.lua
+msgid "Earned %1"
+msgstr "於 %1 獲得"
+
+#: bookorbit_board_data.lua
+msgid "Earned %1 %2"
+msgstr "於 %1 %2 獲得"
+
+#. TRANSLATORS: %1 is the day of the month, %2 the month as it reads inside a date.
+#: bookorbit_board_data.lua
+msgctxt "Day and month name"
+msgid "%1 %2"
+msgstr "%2 %1"
+
+#. TRANSLATORS: pages turned today; %1 is the count, such as +12, shown bold.
+#: bookorbit_board_decor.lua
+msgid "%1 today"
+msgstr "今天 %1"
+
+#: bookorbit_board_decor.lua
+msgid "Reading with you"
+msgstr "陪你閱讀"
+
+#: bookorbit_board_decor.lua
+msgid "Fast asleep"
+msgstr "睡得很熟"
+
+#: bookorbit_board_decor.lua
+msgid "Wakes up when you read"
+msgstr "你閱讀時就會醒來"
+
+#: bookorbit_board_decor.lua
+msgid "%1 day in a row!"
+msgid_plural "%1 days in a row!"
+msgstr[0] "連續 %1 天！"
+
+#: bookorbit_board_decor.lua
+msgid "A new best"
+msgstr "新紀錄"
+
+#: bookorbit_board_decor.lua
+msgid "Your best is %1"
+msgstr "你的最佳紀錄是 %1"
+
+#: bookorbit_board_decor.lua
+msgid "Book finished!"
+msgstr "讀完一本書！"
+
+#: bookorbit_board_decor.lua
+msgid "%1 read today"
+msgstr "今天已讀 %1"
+
+#: bookorbit_board_decor.lua
+msgid "Past bedtime"
+msgstr "過了就寢時間"
+
+#: bookorbit_board_decor.lua
+msgid "Open a book to start"
+msgstr "開啟一本書開始閱讀"
+
+#: bookorbit_board_decor.lua
+msgid "Ready when you are"
+msgstr "隨時準備好"
+
+#: bookorbit_board_decor.lua
+msgid "%1% lit"
+msgstr "已點亮 %1%"
+
+#: bookorbit_board_decor.lua
+msgid "since %1"
+msgstr "自 %1 起"
+
+#: bookorbit_board_decor.lua bookorbit_board_edit.lua
+msgid "Pages turned"
+msgstr "翻過的頁數"
+
+#: bookorbit_board_decor.lua bookorbit_board_edit.lua
+msgid "Glyph of the day"
+msgstr "今日字形"
+
+#: bookorbit_board_decor.lua
+msgid "No glyph today."
+msgstr "今天沒有字形。"
+
+#: bookorbit_board_decor.lua
+msgid "The fonts on this device have no glyph to show today."
+msgstr "此裝置的字型今天沒有可顯示的字形。"
+
+#: bookorbit_board_decor.lua bookorbit_board_edit.lua
+msgid "Tree rings"
+msgstr "年輪"
+
+#: bookorbit_board_decor.lua
+msgid "A ring grows for every month you read."
+msgstr "你每閱讀一個月，就會長出一圈年輪。"
+
+#: bookorbit_board_decor.lua bookorbit_download_sheet.lua
+#: bookorbit_status_page.lua
+msgid "%1, %2"
+msgstr "%1，%2"
+
+#: bookorbit_board_decor.lua
+msgid "One ring a month"
+msgstr "每月一圈"
+
+#: bookorbit_board_decor.lua
+msgid "Widest"
+msgstr "最寬"
+
+#: bookorbit_board_decor.lua
+msgid "Thinnest"
+msgstr "最窄"
+
+#: bookorbit_board_decor.lua
+msgid "12 months"
+msgstr "12 個月"
+
+#: bookorbit_board_decor.lua
+msgid "Widest ring"
+msgstr "最寬的年輪"
+
+#: bookorbit_board_decor.lua
+msgid "End"
+msgstr "結束"
+
+#: bookorbit_board_decor.lua
+msgid "now"
+msgstr "現在"
+
+#: bookorbit_board_decor.lua
+msgid "Next stop"
+msgstr "下一站"
+
+#: bookorbit_board_decor.lua
+msgid "Open a book and its chapters line up here."
+msgstr "開啟一本書，它的章節會在此排成一列。"
+
+#: bookorbit_board_decor.lua
+msgid "Open a book to start."
+msgstr "開啟一本書開始閱讀。"
+
+#: bookorbit_board_decor.lua
+msgid "%1 stop to the end"
+msgid_plural "%1 stops to the end"
+msgstr[0] "距離結尾還有 %1 站"
+
+#. TRANSLATORS: %1 is the reading time left, such as 3 h 20 min, shown bold.
+#: bookorbit_board_decor.lua
+msgid "End of book in %1"
+msgstr "在 %1 內讀完這本書"
+
+#: bookorbit_board_decor.lua
+msgid "%1 stop"
+msgid_plural "%1 stops"
+msgstr[0] "%1 站"
+
+#: bookorbit_board_decor.lua
+msgid "Common"
+msgstr "普通"
+
+#: bookorbit_board_decor.lua
+msgid "Rare"
+msgstr "稀有"
+
+#: bookorbit_board_decor.lua
+msgid "Epic"
+msgstr "史詩"
+
+#: bookorbit_board_decor.lua
+msgid "Legendary"
+msgstr "傳說"
+
+#: bookorbit_board_decor.lua
+msgid "Badges show up here with a newer BookOrbit server."
+msgstr "使用較新的 BookOrbit 伺服器後，徽章會顯示在此。"
+
+#: bookorbit_board_decor.lua
+msgid "Needs a newer server."
+msgstr "需要較新的伺服器。"
+
+#: bookorbit_board_decor.lua bookorbit_board_edit.lua
+msgid "Next badge"
+msgstr "下一個徽章"
+
+#: bookorbit_board_decor.lua
+msgid "Achievements are off."
+msgstr "成就已關閉。"
+
+#: bookorbit_board_decor.lua
+msgid "Achievements are turned off in your BookOrbit settings."
+msgstr "成就已在你的 BookOrbit 設定中關閉。"
+
+#: bookorbit_board_decor.lua
+msgid "No badges yet."
+msgstr "尚無徽章。"
+
+#: bookorbit_board_decor.lua
+msgid "Read a little and your first badge shows up here."
+msgstr "讀一點書，你的第一個徽章就會顯示在此。"
+
+#: bookorbit_board_decor.lua
+msgid "New badge"
+msgstr "新徽章"
+
+#: bookorbit_board_decor.lua bookorbit_board_widgets.lua
+#: bookorbit_catalog_board.lua bookorbit_catalog_detail.lua
+#: bookorbit_detail_view.lua bookorbit_download_sheet.lua
+#: bookorbit_list_data.lua bookorbit_list_view.lua bookorbit_text_pages.lua
+msgid "%1 of %2"
+msgstr "%1 / %2"
+
+#: bookorbit_board_decor.lua
+msgid "Books you download and never open collect dust here."
+msgstr "你下載後從未開啟的書會在此積灰塵。"
+
+#: bookorbit_board_decor.lua bookorbit_board_edit.lua
+msgid "Gathering dust"
+msgstr "正在積灰塵"
+
+#: bookorbit_board_decor.lua
+msgid "Unopened books collect dust here."
+msgstr "未開啟的書會在此積灰塵。"
+
+#: bookorbit_board_decor.lua
+msgid "Never opened in %1 month"
+msgid_plural "Never opened in %1 months"
+msgstr[0] "%1 個月未開啟"
+
+#: bookorbit_board_decor.lua
+msgid "Never opened in %1 day"
+msgid_plural "Never opened in %1 days"
+msgstr[0] "%1 天未開啟"
+
+#: bookorbit_board_decor.lua
+msgid "%1 month unopened"
+msgid_plural "%1 months unopened"
+msgstr[0] "%1 個月未開啟"
+
+#: bookorbit_board_decor.lua
+msgid "%1 day unopened"
+msgid_plural "%1 days unopened"
+msgstr[0] "%1 天未開啟"
+
+#: bookorbit_board_decor.lua
+msgid "Open"
+msgstr "開啟"
+
+#: bookorbit_board_decor.lua bookorbit_catalog.lua bookorbit_list_data.lua
+msgid "%1 book"
+msgid_plural "%1 books"
+msgstr[0] "%1 本書"
+
+#: bookorbit_board_decor.lua
+msgid "%1 more never opened, %2 MB in all"
+msgid_plural "%1 more never opened, %2 MB in all"
+msgstr[0] "另外 %1 本從未開啟，合計 %2 MB"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Finish forecast"
+msgstr "完成預測"
+
+#: bookorbit_board_edit.lua
+msgid "When your book ends at your pace"
+msgstr "依你的速度，何時讀完這本書"
+
+#: bookorbit_board_edit.lua
+msgid "One square a day for a whole year"
+msgstr "一整年，每天一格"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Year in reading"
+msgstr "年度閱讀"
+
+#: bookorbit_board_edit.lua
+msgid "Ahead or behind on your yearly goal"
+msgstr "年度目標超前或落後"
+
+#: bookorbit_board_edit.lua
+msgid "Goal pace"
+msgstr "目標進度"
+
+#: bookorbit_board_edit.lua
+msgid "Brightness and warmth steppers"
+msgstr "亮度和暖色調節"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Light"
+msgstr "燈光"
+
+#: bookorbit_board_edit.lua
+msgid "A word you looked up, in context"
+msgstr "你查過的單字，附上下文"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Word of the day"
+msgstr "每日單字"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "A year ago"
+msgstr "一年前"
+
+#: bookorbit_board_edit.lua
+msgid "What you were reading last year"
+msgstr "你去年在讀什麼"
+
+#: bookorbit_board_edit.lua
+msgid "Quick settings"
+msgstr "快速設定"
+
+#: bookorbit_board_edit.lua
+msgid "Wi-Fi, light, night mode, rotate, sync"
+msgstr "Wi-Fi、燈光、夜間模式、旋轉、同步"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Reading records"
+msgstr "閱讀紀錄"
+
+#: bookorbit_board_edit.lua
+msgid "Your longest and average sessions"
+msgstr "你最長和平均的閱讀時段"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "When you read"
+msgstr "你的閱讀時間"
+
+#: bookorbit_board_edit.lua
+msgid "Your reading by hour of the day"
+msgstr "你一天中各時段的閱讀量"
+
+#: bookorbit_board_edit.lua
+msgid "Covers of the books you finished"
+msgstr "你讀完的書的封面"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Finished this year"
+msgstr "今年讀完"
+
+#: bookorbit_board_edit.lua
+msgid "Books you put down a while ago"
+msgstr "你一陣子前放下的書"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Pick back up"
+msgstr "繼續閱讀"
+
+#: bookorbit_board_edit.lua
+msgid "Books waiting for their turn"
+msgstr "等待輪到它們的書"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Want to read"
+msgstr "想讀"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+#: bookorbit_catalog_board.lua bookorbit_detail_data.lua
+msgid "Continue reading"
+msgstr "繼續閱讀"
+
+#: bookorbit_board_edit.lua
+msgid "Your current book with Resume"
+msgstr "你目前的書，附繼續閱讀"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Also reading"
+msgstr "同時在讀"
+
+#: bookorbit_board_edit.lua
+msgid "The rest of your pile"
+msgstr "你書堆的其餘部分"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+#: bookorbit_highlight_sheet.lua
+msgid "Highlight of the day"
+msgstr "每日劃線"
+
+#: bookorbit_board_edit.lua
+msgid "One of your highlights, daily"
+msgstr "每天一則你的劃線"
+
+#: bookorbit_board_edit.lua
+msgid "Days in a row, and your best"
+msgstr "連續天數和你的最佳紀錄"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Streak"
+msgstr "連續紀錄"
+
+#: bookorbit_board_edit.lua
+msgid "Minutes read each day"
+msgstr "每天閱讀的分鐘數"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "This week"
+msgstr "本週"
+
+#: bookorbit_board_edit.lua
+msgid "Minutes read today"
+msgstr "今天閱讀的分鐘數"
+
+#: bookorbit_board_edit.lua
+msgid "Reading calendar"
+msgstr "閱讀日曆"
+
+#: bookorbit_board_edit.lua
+msgid "This month, one square a day"
+msgstr "本月，每天一格"
+
+#: bookorbit_board_edit.lua
+msgid "The next book in each series you read"
+msgstr "你所讀每個系列的下一本書"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Up next in series"
+msgstr "系列下一本"
+
+#: bookorbit_board_edit.lua
+msgid "A shuffle of your library"
+msgstr "隨機挑選你的書庫"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+msgid "Discover"
+msgstr "探索"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua bookorbit_catalog.lua
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+msgid "Recently added"
+msgstr "最近新增"
+
+#: bookorbit_board_edit.lua
+msgid "The newest books in your library"
+msgstr "你書庫中最新的書"
+
+#: bookorbit_board_edit.lua
+msgid "One library, collection, SmartScope, author or series"
+msgstr "一個書庫、收藏、SmartScope、作者或系列"
+
+#: bookorbit_board_edit.lua
+msgid "Shelf from your library"
+msgstr "來自你書庫的書架"
+
+#: bookorbit_board_edit.lua
+msgid "All your books"
+msgstr "你的所有書"
+
+#: bookorbit_board_edit.lua bookorbit_board_store.lua
+#: bookorbit_board_widgets.lua bookorbit_catalog_board.lua
+#: bookorbit_catalog_detail.lua bookorbit_catalog_lists.lua
+#: bookorbit_detail_data.lua bookorbit_main_menu.lua bookorbit_menu_sheet.lua
+#: bookorbit_settings_page.lua
+msgid "Library"
+msgstr "書庫"
+
+#: bookorbit_board_edit.lua
+msgid "Every series"
+msgstr "每個系列"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua bookorbit_catalog.lua
+#: bookorbit_catalog_lists.lua bookorbit_list_pages.lua
+#: bookorbit_menu_sheet.lua
+msgid "Series"
+msgstr "系列"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua bookorbit_catalog.lua
+#: bookorbit_catalog_lists.lua bookorbit_list_pages.lua
+#: bookorbit_menu_sheet.lua
+msgid "Authors"
+msgstr "作者"
+
+#: bookorbit_board_edit.lua
+msgid "Every author"
+msgstr "每位作者"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua bookorbit_catalog.lua
+#: bookorbit_catalog_detail.lua bookorbit_detail_data.lua
+#: bookorbit_list_pages.lua bookorbit_menu_sheet.lua
+msgid "Collections"
+msgstr "收藏"
+
+#: bookorbit_board_edit.lua
+msgid "Your collections"
+msgstr "你的收藏"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua bookorbit_catalog.lua
+#: bookorbit_list_pages.lua bookorbit_menu_sheet.lua
+msgid "SmartScopes"
+msgstr "SmartScopes"
+
+#: bookorbit_board_edit.lua
+msgid "Your saved SmartScopes"
+msgstr "你儲存的 SmartScopes"
+
+#: bookorbit_board_edit.lua
+msgid "Books on this device, and space left"
+msgstr "此裝置上的書，以及剩餘空間"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua bookorbit_catalog.lua
+#: bookorbit_catalog_lists.lua bookorbit_detail_view.lua
+#: bookorbit_menu_sheet.lua
+msgid "On device"
+msgstr "在此裝置上"
+
+#: bookorbit_board_edit.lua bookorbit_board_widgets.lua
+#: bookorbit_catalog_lists.lua
+msgid "Search"
+msgstr "搜尋"
+
+#: bookorbit_board_edit.lua
+msgid "Search your library"
+msgstr "搜尋你的書庫"
+
+#: bookorbit_board_edit.lua
+msgid "Clock"
+msgstr "時鐘"
+
+#: bookorbit_board_edit.lua
+msgid "Time and date, each minute"
+msgstr "時間和日期，每分鐘"
+
+#: bookorbit_board_edit.lua
+msgid "Last sync, with Sync now"
+msgstr "上次同步，附立即同步"
+
+#: bookorbit_board_edit.lua bookorbit_menu_sheet.lua
+#: bookorbit_settings_page.lua bookorbit_status_page.lua
+msgid "Sync status"
+msgstr "同步狀態"
+
+#: bookorbit_board_edit.lua
+msgid "A cat that keeps you company"
+msgstr "一隻陪伴你的貓"
+
+#: bookorbit_board_edit.lua
+msgid "Reading buddy"
+msgstr "閱讀夥伴貓"
+
+#: bookorbit_board_edit.lua
+msgid "A floppy-eared friend for every chapter"
+msgstr "每章都有垂耳朋友陪伴"
+
+#: bookorbit_board_edit.lua
+msgid "Reading dog"
+msgstr "閱讀夥伴狗"
+
+#: bookorbit_board_edit.lua
+msgid "A quiet companion with a curious nose"
+msgstr "安靜的夥伴，有好奇的鼻子"
+
+#: bookorbit_board_edit.lua
+msgid "Reading rabbit"
+msgstr "閱讀夥伴兔"
+
+#: bookorbit_board_edit.lua
+msgid "A feathered friend for one more page"
+msgstr "有羽毛的朋友，陪你多讀一頁"
+
+#: bookorbit_board_edit.lua
+msgid "Reading owl"
+msgstr "閱讀夥伴貓頭鷹"
+
+#: bookorbit_board_edit.lua
+msgid "A little bookworm in a feathered coat"
+msgstr "穿著羽毛外套的小書蟲"
+
+#: bookorbit_board_edit.lua
+msgid "Reading penguin"
+msgstr "閱讀夥伴企鵝"
+
+#: bookorbit_board_edit.lua
+msgid "Reading robot"
+msgstr "閱讀夥伴機器人"
+
+#: bookorbit_board_edit.lua
+msgid "Recharges with a good book"
+msgstr "靠一本好書充電"
+
+#: bookorbit_board_edit.lua
+msgid "A tiny night owl with a cape and fangs"
+msgstr "披著斗篷、露出獠牙的小夜貓子"
+
+#: bookorbit_board_edit.lua
+msgid "Reading vampire"
+msgstr "閱讀夥伴吸血鬼"
+
+#: bookorbit_board_edit.lua
+msgid "A little dragon guarding a hoard of stories"
+msgstr "守護故事寶藏的小龍"
+
+#: bookorbit_board_edit.lua
+msgid "Reading dragon"
+msgstr "閱讀夥伴龍"
+
+#: bookorbit_board_edit.lua
+msgid "A friendly spirit between the pages"
+msgstr "書頁間友善的靈魂"
+
+#: bookorbit_board_edit.lua
+msgid "Reading ghost"
+msgstr "閱讀夥伴幽靈"
+
+#: bookorbit_board_edit.lua
+msgid "A book that reads you back"
+msgstr "一本會反過來讀你的書"
+
+#: bookorbit_board_edit.lua
+msgid "Reading mimic"
+msgstr "閱讀夥伴寶箱怪"
+
+#: bookorbit_board_edit.lua
+msgid "Reading mummy"
+msgstr "閱讀夥伴木乃伊"
+
+#: bookorbit_board_edit.lua
+msgid "Three thousand years of catching up"
+msgstr "三千年來一直想追上進度"
+
+#: bookorbit_board_edit.lua
+msgid "Never without her spellbook"
+msgstr "從不離開她的魔法書"
+
+#: bookorbit_board_edit.lua
+msgid "Reading witch"
+msgstr "閱讀夥伴女巫"
+
+#: bookorbit_board_edit.lua
+msgid "Reading skeleton"
+msgstr "閱讀夥伴骷髏"
+
+#: bookorbit_board_edit.lua
+msgid "Reads to the bone"
+msgstr "讀到骨子裡"
+
+#: bookorbit_board_edit.lua
+msgid "Burns the midnight oil"
+msgstr "挑燈夜讀"
+
+#: bookorbit_board_edit.lua
+msgid "Reading candle"
+msgstr "閱讀夥伴蠟燭"
+
+#: bookorbit_board_edit.lua
+msgid "Came a long way for a good book"
+msgstr "為了好書遠道而來"
+
+#: bookorbit_board_edit.lua
+msgid "Reading alien"
+msgstr "閱讀夥伴外星人"
+
+#: bookorbit_board_edit.lua
+msgid "Chapter line"
+msgstr "章節線"
+
+#: bookorbit_board_edit.lua
+msgid "Your book as a line, chapters as stops"
+msgstr "你的書是一條線，章節是車站"
+
+#: bookorbit_board_edit.lua
+msgid "The badge you are closest to earning"
+msgstr "你最接近獲得的徽章"
+
+#: bookorbit_board_edit.lua
+msgid "Books you downloaded and never opened"
+msgstr "你下載後從未開啟的書"
+
+#: bookorbit_board_edit.lua
+msgid "A ring for every month you read"
+msgstr "你每閱讀一個月就有一圈年輪"
+
+#: bookorbit_board_edit.lua
+msgid "Every page, on a counter"
+msgstr "每一頁，都在計數器上"
+
+#: bookorbit_board_edit.lua
+msgid "One letter from your fonts"
+msgstr "來自你字型的一個字母"
+
+#: bookorbit_board_edit.lua
+msgid "A clock face, each minute"
+msgstr "時鐘面，每分鐘"
+
+#: bookorbit_board_edit.lua
+msgid "Analog clock"
+msgstr "類比時鐘"
+
+#: bookorbit_board_edit.lua
+msgid "Moon phase"
+msgstr "月相"
+
+#: bookorbit_board_edit.lua
+msgid "Tonight's moon"
+msgstr "今晚的月亮"
+
+#: bookorbit_board_edit.lua
+msgctxt "Widget category"
+msgid "New"
+msgstr "新"
+
+#: bookorbit_board_edit.lua
+msgctxt "Widget category"
+msgid "Reading"
+msgstr "閱讀"
+
+#: bookorbit_board_edit.lua bookorbit_catalog_board.lua
+#: bookorbit_settings_page.lua
+msgid "Stats"
+msgstr "統計"
+
+#: bookorbit_board_edit.lua bookorbit_catalog_lists.lua bookorbit_main_menu.lua
+msgid "Device"
+msgstr "裝置"
+
+#: bookorbit_board_edit.lua bookorbit_board_store.lua
+msgid "Decor"
+msgstr "裝飾"
+
+#: bookorbit_board_edit.lua
+msgid "There is not enough room on this page for that size."
+msgstr "此頁沒有足夠空間容納該大小。"
+
+#: bookorbit_board_edit.lua
+msgid "%1 is full. Remove a widget there first."
+msgstr "%1 已滿。請先移除那裡的一個小工具。"
+
+#: bookorbit_board_edit.lua
+msgid "Moved to %1."
+msgstr "已移到 %1。"
+
+#: bookorbit_board_edit.lua
+msgid "This page is full. Remove a widget first, or add it on another page."
+msgstr "此頁已滿。請先移除一個小工具，或將它加到另一頁。"
+
+#: bookorbit_board_edit.lua
+msgid "Show a shelf of"
+msgstr "顯示書架："
+
+#: bookorbit_board_edit.lua
+msgid "Pick where its books come from"
+msgstr "選擇它的書來自何處"
+
+#: bookorbit_board_edit.lua
+msgid "A library, collection or SmartScope"
+msgstr "書庫、收藏或 SmartScope"
+
+#: bookorbit_board_edit.lua
+msgid "An author"
+msgstr "一位作者"
+
+#: bookorbit_board_edit.lua
+msgid "A series"
+msgstr "一個系列"
+
+#: bookorbit_board_edit.lua bookorbit_catalog_board.lua
+#: bookorbit_catalog_detail.lua bookorbit_detail_data.lua
+msgid "Pages"
+msgstr "頁面"
+
+#: bookorbit_board_edit.lua
+msgid "Back to how it started"
+msgstr "回到最初的樣子"
+
+#: bookorbit_board_edit.lua
+msgid "Reset this page"
+msgstr "重設此頁"
+
+#: bookorbit_board_edit.lua
+msgid "Every page back to how it started"
+msgstr "每一頁都回到最初的樣子"
+
+#: bookorbit_board_edit.lua
+msgid "Reset all pages"
+msgstr "重設所有頁面"
+
+#: bookorbit_board_edit.lua
+msgid "Reset all pages?"
+msgstr "要重設所有頁面嗎？"
+
+#: bookorbit_board_edit.lua
+msgid "Every page goes back to its starting layout."
+msgstr "每一頁都會回到起始版面。"
+
+#: bookorbit_board_edit.lua bookorbit_settings_page.lua
+msgid "Reset"
+msgstr "重設"
+
+#: bookorbit_board_store.lua bookorbit_catalog_detail.lua
+#: bookorbit_menu_sheet.lua bookorbit_settings_page.lua
+msgid "Home"
+msgstr "首頁"
+
+#: bookorbit_board_store.lua
+msgid "Insights"
+msgstr "洞察"
+
+#: bookorbit_board_ui.lua bookorbit_board_widgets.lua bookorbit_menu_sheet.lua
+#: bookorbit_status_page.lua
+msgid "Offline"
+msgstr "離線"
+
+#: bookorbit_board_widgets.lua
+msgid "Pick a book to start"
+msgstr "挑一本書開始"
+
+#: bookorbit_board_widgets.lua
+msgid "Start here"
+msgstr "從這裡開始"
+
+#: bookorbit_board_widgets.lua
+msgid "Three picks from your library"
+msgstr "從你書庫挑選三本"
+
+#: bookorbit_board_widgets.lua
+msgid "Picks from your library"
+msgstr "來自你書庫的精選"
+
+#: bookorbit_board_widgets.lua bookorbit_detail_data.lua
+#: bookorbit_download_sheet.lua
+msgid "Start reading"
+msgstr "開始閱讀"
+
+#: bookorbit_board_widgets.lua
+msgid "Shuffle"
+msgstr "隨機挑選"
+
+#: bookorbit_board_widgets.lua
+msgid "Pick a book from your library to begin"
+msgstr "從你的書庫挑一本書開始"
+
+#: bookorbit_board_widgets.lua
+msgid "Continue reading · %1 of %2"
+msgstr "繼續閱讀 · %1 / %2"
+
+#: bookorbit_board_widgets.lua bookorbit_detail_data.lua
+#: bookorbit_list_data.lua bookorbit_list_pages.lua
+msgid "%1 left"
+msgstr "剩餘 %1"
+
+#: bookorbit_board_widgets.lua bookorbit_book_peek.lua
+#: bookorbit_catalog_detail.lua bookorbit_catalog_lists.lua
+#: bookorbit_detail_data.lua bookorbit_download_sheet.lua
+msgid "Download"
+msgstr "下載"
+
+#: bookorbit_board_widgets.lua
+msgid "Resume"
+msgstr "繼續"
+
+#: bookorbit_board_widgets.lua
+msgid "Resume reading"
+msgstr "繼續閱讀"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#. TRANSLATORS: a reading streak; %1 is the number of days, shown large.
+#: bookorbit_board_widgets.lua
+msgid "%1 day"
+msgid_plural "%1 days"
+msgstr[0] "%1 天"
+
+#: bookorbit_board_widgets.lua
+msgid "Read today"
+msgstr "今天已讀"
+
+#: bookorbit_board_widgets.lua
+msgid "best %1"
+msgstr "最佳 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "Nothing yet"
+msgstr "尚無內容"
+
+#: bookorbit_board_widgets.lua
+msgid "Not yet"
+msgstr "尚未"
+
+#: bookorbit_board_widgets.lua
+msgid "avg %1 min"
+msgstr "平均 %1 分鐘"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 goal"
+msgstr "%1 目標"
+
+#: bookorbit_board_widgets.lua
+msgid "Set a goal in BookOrbit."
+msgstr "在 BookOrbit 中設定目標。"
+
+#: bookorbit_board_widgets.lua
+msgid "Set a reading goal in BookOrbit to track your pace."
+msgstr "在 BookOrbit 中設定閱讀目標，以追蹤你的進度。"
+
+#: bookorbit_board_widgets.lua
+msgid "First book starts it"
+msgstr "第一本書就會啟動它"
+
+#: bookorbit_board_widgets.lua bookorbit_menu_sheet.lua
+#: bookorbit_settings_page.lua
+msgid "New"
+msgstr "新"
+
+#: bookorbit_board_widgets.lua
+msgid "Starting out"
+msgstr "剛起步"
+
+#: bookorbit_board_widgets.lua
+msgid "Goal met"
+msgstr "已達成目標"
+
+#: bookorbit_board_widgets.lua
+msgid "Goal met · on pace for %1"
+msgstr "已達成目標 · 依進度可達 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "on pace for %1"
+msgstr "依進度可達 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 ahead"
+msgstr "超前 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 ahead of pace"
+msgstr "比進度超前 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 behind"
+msgstr "落後 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 behind pace"
+msgstr "比進度落後 %1"
+
+#: bookorbit_board_widgets.lua bookorbit_list_data.lua
+msgid "%1 of 1 book"
+msgid_plural "%1 of %2 books"
+msgstr[0] "%1 / %2 本書"
+
+#: bookorbit_board_widgets.lua
+msgid "Less"
+msgstr "較少"
+
+#: bookorbit_board_widgets.lua
+msgid "More"
+msgstr "較多"
+
+#: bookorbit_board_widgets.lua
+msgid "Your reading days fill in here"
+msgstr "你的閱讀日會填滿此處"
+
+#. TRANSLATORS: %1 is the most time read in one day, shown bold; %2 that day's date, such as Sat 17 Oct.
+#: bookorbit_board_widgets.lua
+msgid "Best day %1, %2"
+msgstr "最佳日 %1，%2"
+
+#. TRANSLATORS: short weekday, day of the month, then the short month as it reads inside a date.
+#: bookorbit_board_widgets.lua
+msgctxt "Weekday, day and month"
+msgid "%1 %2 %3"
+msgstr "%1 %2 %3"
+
+#: bookorbit_board_widgets.lua
+msgid "Past 1 month"
+msgid_plural "Past %1 months"
+msgstr[0] "過去 %1 個月"
+
+#: bookorbit_board_widgets.lua
+msgctxt "Time read"
+msgid "read"
+msgstr "已讀"
+
+#: bookorbit_board_widgets.lua
+msgid "day"
+msgid_plural "days"
+msgstr[0] "天"
+
+#: bookorbit_board_widgets.lua
+msgid "best streak"
+msgstr "最佳連續紀錄"
+
+#: bookorbit_board_widgets.lua
+msgid "a reading day"
+msgstr "一個閱讀日"
+
+#: bookorbit_board_widgets.lua
+msgid "1 day"
+msgid_plural "%1 days"
+msgstr[0] "%1 天"
+
+#: bookorbit_board_widgets.lua
+msgid "1 day read"
+msgid_plural "%1 days read"
+msgstr[0] "已讀 %1 天"
+
+#: bookorbit_board_widgets.lua bookorbit_catalog_lists.lua
+#: bookorbit_detail_view.lua
+msgid "All %1"
+msgstr "全部 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "Books you start show up here."
+msgstr "你開始的書會顯示在此。"
+
+#: bookorbit_board_widgets.lua
+msgid "Your highlights come back here, one a day."
+msgstr "你的劃線會每天一則回到此處。"
+
+#: bookorbit_board_widgets.lua bookorbit_catalog_board.lua
+#: bookorbit_catalog_lists.lua bookorbit_detail_view.lua
+msgid "In progress"
+msgstr "進行中"
+
+#: bookorbit_board_widgets.lua
+msgid "Mark books Want to read and they wait here."
+msgstr "將書標記為想讀，它們會在此等待。"
+
+#: bookorbit_board_widgets.lua
+msgid "Books you put down a while ago show up here."
+msgstr "你一陣子前放下的書會顯示在此。"
+
+#: bookorbit_board_widgets.lua
+msgid "Books you finish this year gather here."
+msgstr "你今年讀完的書會聚集在此。"
+
+#: bookorbit_board_widgets.lua
+msgid "Shelf"
+msgstr "書架"
+
+#: bookorbit_board_widgets.lua
+msgid "Finished in %1"
+msgstr "於 %1 讀完"
+
+#: bookorbit_board_widgets.lua bookorbit_list_pages.lua
+msgid "See all"
+msgstr "查看全部"
+
+#: bookorbit_board_widgets.lua bookorbit_catalog.lua
+msgid "Loading…"
+msgstr "載入中…"
+
+#: bookorbit_board_widgets.lua
+msgid "Connect to Wi-Fi to fill this shelf."
+msgstr "連上 Wi-Fi 以填滿此書架。"
+
+#: bookorbit_board_widgets.lua bookorbit_catalog.lua
+msgid "Nothing here yet."
+msgstr "此處尚無內容。"
+
+#: bookorbit_board_widgets.lua
+msgid "book"
+msgid_plural "books"
+msgstr[0] "本書"
+
+#: bookorbit_board_widgets.lua
+msgid "series"
+msgid_plural "series"
+msgstr[0] "系列"
+
+#: bookorbit_board_widgets.lua
+msgid "author"
+msgid_plural "authors"
+msgstr[0] "位作者"
+
+#: bookorbit_board_widgets.lua
+msgid "collection"
+msgid_plural "collections"
+msgstr[0] "個收藏"
+
+#: bookorbit_board_widgets.lua
+msgid "scope"
+msgid_plural "scopes"
+msgstr[0] "個範圍"
+
+#: bookorbit_board_widgets.lua
+msgid "book here"
+msgid_plural "books here"
+msgstr[0] "本書在此"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 GB free"
+msgstr "%1 GB 可用"
+
+#: bookorbit_board_widgets.lua bookorbit_bulk_sheet.lua bookorbit_catalog.lua
+#: bookorbit_catalog_bulk_download.lua bookorbit_catalog_lists.lua
+#: bookorbit_list_pages.lua
+msgid "Books"
+msgstr "書籍"
+
+#: bookorbit_board_widgets.lua
+msgid "Title, author"
+msgstr "書名，作者"
+
+#: bookorbit_board_widgets.lua
+msgid "not yet"
+msgstr "尚未"
+
+#: bookorbit_board_widgets.lua bookorbit_main_menu.lua
+#: bookorbit_settings_page.lua
+msgid "Sync"
+msgstr "同步"
+
+#: bookorbit_board_widgets.lua bookorbit_menu_sheet.lua
+#: bookorbit_status_page.lua
+msgid "Synced"
+msgstr "已同步"
+
+#: bookorbit_board_widgets.lua bookorbit_catalog_board.lua
+msgid "saved %1"
+msgstr "已儲存 %1"
+
+#: bookorbit_board_widgets.lua bookorbit_catalog_lists.lua
+#: bookorbit_menu_sheet.lua
+msgid "Connect"
+msgstr "連線"
+
+#: bookorbit_board_widgets.lua bookorbit_book_sheet.lua
+#: bookorbit_status_page.lua
+msgid "Sync now"
+msgstr "立即同步"
+
+#: bookorbit_board_widgets.lua
+msgid "Mornings"
+msgstr "上午"
+
+#: bookorbit_board_widgets.lua
+msgid "Afternoons"
+msgstr "下午"
+
+#: bookorbit_board_widgets.lua
+msgid "Evenings"
+msgstr "晚上"
+
+#: bookorbit_board_widgets.lua
+msgid "Late nights"
+msgstr "深夜"
+
+#: bookorbit_board_widgets.lua
+msgid "Read on this device and your hours show up here."
+msgstr "在此裝置上閱讀，你的時數會顯示在此。"
+
+#: bookorbit_board_widgets.lua
+msgid "Most at %1"
+msgstr "最多在 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "Your records appear as you read on this device."
+msgstr "你在此裝置上閱讀時，紀錄就會出現。"
+
+#: bookorbit_board_widgets.lua
+msgid "longest session"
+msgstr "最長時段"
+
+#: bookorbit_board_widgets.lua
+msgid "pages an hour"
+msgstr "每小時頁數"
+
+#: bookorbit_board_widgets.lua
+msgid "average session"
+msgstr "平均時段"
+
+#: bookorbit_board_widgets.lua
+msgid "sessions"
+msgstr "個時段"
+
+#: bookorbit_board_widgets.lua
+msgid "Night"
+msgstr "夜間"
+
+#: bookorbit_board_widgets.lua
+msgid "Rotate"
+msgstr "旋轉"
+
+#: bookorbit_board_widgets.lua
+msgctxt "Action"
+msgid "Sync"
+msgstr "同步"
+
+#: bookorbit_board_widgets.lua
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: bookorbit_board_widgets.lua
+msgid "This device has no frontlight."
+msgstr "此裝置沒有前置燈。"
+
+#: bookorbit_board_widgets.lua
+msgid "Brightness"
+msgstr "亮度"
+
+#: bookorbit_board_widgets.lua
+msgid "Brightness · Warmth"
+msgstr "亮度 · 暖色"
+
+#: bookorbit_board_widgets.lua
+msgid "Finish"
+msgstr "完成"
+
+#: bookorbit_board_widgets.lua
+msgid "Read a little"
+msgstr "讀一點"
+
+#: bookorbit_board_widgets.lua
+msgid "Read a little on this device and a finish date shows up here."
+msgstr "在此裝置上讀一點，完成日期就會顯示在此。"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 left at ~%2 min a day"
+msgstr "以每天約 %2 分鐘計算，還剩 %1"
+
+#: bookorbit_board_widgets.lua
+msgid "Look up a word while reading and one comes back here each day."
+msgstr "閱讀時查一個單字，每天會有一則回到此處。"
+
+#: bookorbit_board_widgets.lua
+msgid "Look up a word while reading."
+msgstr "閱讀時查一個單字。"
+
+#: bookorbit_board_widgets.lua
+msgid "Check back next year."
+msgstr "明年再來看。"
+
+#: bookorbit_board_widgets.lua
+msgid "Next year, this shows what you were reading today."
+msgstr "明年，此處會顯示你今天在讀什麼。"
+
+#: bookorbit_board_widgets.lua
+msgid "Stopped at %1%"
+msgstr "停在 %1%"
+
+#: bookorbit_board_widgets.lua
+msgid "%1% read"
+msgstr "已讀 %1%"
+
+#: bookorbit_board_widgets.lua
+msgid "Pick it up"
+msgstr "繼續讀"
+
+#: bookorbit_board_widgets.lua
+msgid "%1 over %2 day, then you stopped at %3%."
+msgid_plural "%1 over %2 days, then you stopped at %3%."
+msgstr[0] "%1，歷時 %2 天，然後你停在 %3%。"
+
+#: bookorbit_board_widgets.lua
+msgid "Stopped at %1%."
+msgstr "停在 %1%。"
+
+#: bookorbit_board_widgets.lua
+msgid "Could not draw this widget."
+msgstr "無法繪製此小工具。"
+
+#: bookorbit_book_peek.lua bookorbit_bulk_sheet.lua bookorbit_catalog.lua
+#: bookorbit_catalog_bulk_download.lua bookorbit_catalog_util.lua
+#: bookorbit_catalog_widgets.lua bookorbit_detail_data.lua
+#: bookorbit_waiting_sheet.lua
+msgid "Untitled"
+msgstr "無標題"
+
+#: bookorbit_book_peek.lua bookorbit_download_sheet.lua
+msgid "%1, to %2"
+msgstr "%1，至 %2"
+
+#: bookorbit_book_peek.lua
+msgid "%1 · %2%"
+msgstr "%1 · %2%"
+
+#: bookorbit_book_peek.lua bookorbit_catalog_lists.lua
+#: bookorbit_detail_data.lua bookorbit_update_sheet.lua
+msgid "On this device"
+msgstr "在此裝置上"
+
+#: bookorbit_book_peek.lua bookorbit_detail_data.lua
+msgid "Waiting for Wi-Fi"
+msgstr "等待 Wi-Fi"
+
+#: bookorbit_book_peek.lua bookorbit_catalog_lists.lua
+msgid "Not on this device"
+msgstr "不在此裝置上"
+
+#: bookorbit_book_peek.lua bookorbit_detail_data.lua
+msgctxt "Action"
+msgid "Read"
+msgstr "閱讀"
+
+#: bookorbit_book_peek.lua
+msgid "Cancel download"
+msgstr "取消下載"
+
+#: bookorbit_book_peek.lua bookorbit_detail_data.lua
+msgid "Download later"
+msgstr "稍後下載"
+
+#: bookorbit_book_peek.lua bookorbit_detail_view.lua
+msgid "Details"
+msgstr "詳細資料"
+
+#: bookorbit_book_peek.lua bookorbit_catalog_detail.lua
+#: bookorbit_detail_view.lua bookorbit_text_pages.lua
+msgid "About this book"
+msgstr "關於這本書"
+
+#: bookorbit_book_peek.lua bookorbit_text_pages.lua
+msgid "Genres & tags"
+msgstr "類型與標籤"
+
+#: bookorbit_book_peek.lua
+msgid "Remove from this device"
+msgstr "從此裝置移除"
+
+#: bookorbit_book_peek.lua
+msgid "Stays in your library"
+msgstr "仍留在你的書庫中"
+
+#: bookorbit_book_peek.lua bookorbit_catalog_detail.lua
+msgid "Download options"
+msgstr "下載選項"
+
+#: bookorbit_book_peek.lua
+msgid "Edition, folder and file name"
+msgstr "版本、資料夾和檔案名稱"
+
+#: bookorbit_book_peek.lua
+msgid "Pick books to download or mark read together"
+msgstr "挑選要一起下載或標記為已讀的書"
+
+#: bookorbit_book_peek.lua
+msgid "Select"
+msgstr "選取"
+
+#: bookorbit_book_peek.lua
+msgid "Unselect"
+msgstr "取消選取"
+
+#: bookorbit_book_peek.lua bookorbit_catalog_detail.lua
+#: bookorbit_download_sheet.lua
+msgid "Download cancelled"
+msgstr "下載已取消"
+
+#: bookorbit_book_peek.lua bookorbit_catalog_board.lua
+#: bookorbit_catalog_detail.lua
+msgid "Open the file browser to remove this book."
+msgstr "開啟檔案瀏覽器以移除這本書。"
+
+#: bookorbit_book_sheet.lua
+msgid "Checking…"
+msgstr "檢查中…"
+
+#: bookorbit_book_sheet.lua
+msgid "No position yet"
+msgstr "尚無位置"
+
+#. TRANSLATORS: Shown beside "BookOrbit" when the server could not be asked for the reading position.
+#: bookorbit_book_sheet.lua
+msgid "Could not check"
+msgstr "無法檢查"
+
+#: bookorbit_book_sheet.lua
+msgid "%1, page %2 of %3"
+msgstr "%1，第 %2 / %3 頁"
+
+#: bookorbit_book_sheet.lua
+msgid "Not checked yet"
+msgstr "尚未檢查"
+
+#. TRANSLATORS: Button beside "Not checked yet": asks BookOrbit for the reading position, turning on Wi-Fi if needed.
+#: bookorbit_book_sheet.lua
+msgid "Check now"
+msgstr "立即檢查"
+
+#: bookorbit_book_sheet.lua bookorbit_main_menu.lua
+msgid "This device"
+msgstr "此裝置"
+
+#: bookorbit_book_sheet.lua bookorbit_catalog.lua bookorbit_main_menu.lua
+#: bookorbit_settings_page.lua bookorbit_sync_sheet.lua main.lua
+msgid "BookOrbit"
+msgstr "BookOrbit"
+
+#: bookorbit_book_sheet.lua bookorbit_settings_page.lua
+msgid "BookOrbit is further ahead"
+msgstr "BookOrbit 的進度較前面"
+
+#: bookorbit_book_sheet.lua
+msgid "BookOrbit has an earlier place"
+msgstr "BookOrbit 的位置較後面"
+
+#: bookorbit_book_sheet.lua
+msgid "Go back to %1"
+msgstr "回到 %1"
+
+#: bookorbit_book_sheet.lua
+msgid "Jump to %1"
+msgstr "跳到 %1"
+
+#: bookorbit_book_sheet.lua
+msgid "Stay at %1"
+msgstr "留在 %1"
+
+#: bookorbit_book_sheet.lua
+msgid "Stay here"
+msgstr "留在這裡"
+
+#: bookorbit_book_sheet.lua
+msgid "Reading time syncs either way. Highlights and bookmarks don't sync for this copy."
+msgstr "閱讀時間無論如何都會同步。此副本的劃線和書籤不會同步。"
+
+#: bookorbit_book_sheet.lua
+msgid "Highlights, bookmarks and reading time sync either way."
+msgstr "劃線、書籤和閱讀時間無論如何都會同步。"
+
+#: bookorbit_book_sheet.lua
+msgid "When BookOrbit is ahead"
+msgstr "當 BookOrbit 較前面時"
+
+#: bookorbit_book_sheet.lua
+msgid "When BookOrbit is behind"
+msgstr "當 BookOrbit 較後面時"
+
+#: bookorbit_book_sheet.lua bookorbit_settings_page.lua
+msgid "Ask"
+msgstr "詢問"
+
+#: bookorbit_book_sheet.lua bookorbit_menu_sheet.lua
+msgid "Synced %1"
+msgstr "已於 %1 同步"
+
+#: bookorbit_book_sheet.lua
+msgid "In BookOrbit"
+msgstr "在 BookOrbit 中"
+
+#: bookorbit_book_sheet.lua
+msgid "Not matched yet"
+msgstr "尚未配對"
+
+#: bookorbit_book_sheet.lua bookorbit_menu_sheet.lua bookorbit_status_page.lua
+msgid "Syncing…"
+msgstr "同步中…"
+
+#: bookorbit_book_sheet.lua bookorbit_main_menu.lua bookorbit_settings_page.lua
+msgid "Open BookOrbit"
+msgstr "開啟 BookOrbit"
+
+#: bookorbit_book_sheet.lua
+msgid "Could not sync: %1"
+msgstr "無法同步：%1"
+
+#: bookorbit_book_sheet.lua
+msgid "This copy is a different file from the one in BookOrbit. Progress syncs as a percentage. Highlights and bookmarks don't sync. Download the book from BookOrbit to sync everything."
+msgstr "此副本與 BookOrbit 中的檔案不同。進度會以百分比同步。劃線和書籤不會同步。從 BookOrbit 下載這本書即可同步所有內容。"
+
+#: bookorbit_book_sheet.lua bookorbit_settings_page.lua
+msgid "Auto-sync"
+msgstr "自動同步"
+
+#: bookorbit_book_sheet.lua
+msgid "For every book"
+msgstr "適用於每本書"
+
+#: bookorbit_book_sheet.lua
+msgid "Book details in BookOrbit"
+msgstr "BookOrbit 中的書籍詳細資料"
+
+#: bookorbit_book_sheet.lua
+msgid "%1 highlights, %2 bookmarks"
+msgstr "%1 個劃線、%2 個書籤"
+
+#: bookorbit_book_sheet.lua
+msgid "Open BookOrbit Home"
+msgstr "開啟 BookOrbit 首頁"
+
+#: bookorbit_book_sheet.lua bookorbit_book_sync.lua
+msgid "Book synced"
+msgstr "書籍已同步"
+
+#: bookorbit_book_sync.lua
+msgid "BookOrbit sign-in failed. Check your account"
+msgstr "BookOrbit 登入失敗。請檢查你的帳戶"
+
+#: bookorbit_book_sync.lua
+msgid "BookOrbit server not reachable"
+msgstr "無法連上 BookOrbit 伺服器"
+
+#: bookorbit_book_sync.lua
+msgid "This book is not in your BookOrbit library"
+msgstr "這本書不在你的 BookOrbit 書庫中"
+
+#: bookorbit_book_sync.lua
+msgid "1 reading event."
+msgid_plural "%1 reading events."
+msgstr[0] "%1 個閱讀事件。"
+
+#: bookorbit_book_sync.lua bookorbit_highlight_summary.lua
+msgid "Highlights synced: %1 uploaded, %2 applied, %3 deleted."
+msgstr "劃線已同步：已上傳 %1 個，已套用 %2 個，已刪除 %3 個。"
+
+#: bookorbit_book_sync.lua bookorbit_sweep.lua main.lua
+msgid "BookOrbit server needs an update for two-way highlights."
+msgstr "BookOrbit 伺服器需要更新，才能雙向同步劃線。"
+
+#: bookorbit_book_sync.lua bookorbit_sweep.lua
+msgid "Two-way highlight and bookmark sync is disabled."
+msgstr "劃線和書籤雙向同步已停用。"
+
+#: bookorbit_book_sync.lua
+msgid "Progress was not changed."
+msgstr "進度未變更。"
+
+#: bookorbit_book_sync.lua
+msgid "Some uploads failed and will retry on the next sync."
+msgstr "有些上傳失敗，會在下次同步時重試。"
+
+#: bookorbit_book_sync.lua
+msgid "BookOrbit sync is already running"
+msgstr "BookOrbit 同步已在執行"
+
+#: bookorbit_book_sync.lua main.lua
+msgid "Sign in to BookOrbit first"
+msgstr "請先登入 BookOrbit"
+
+#: bookorbit_bookmarks.lua
+msgid "in %1"
+msgstr "在 %1 中"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Download books"
+msgstr "下載書籍"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Download settings"
+msgstr "下載設定"
+
+#: bookorbit_bulk_sheet.lua bookorbit_download_sheet.lua
+msgid "Folder"
+msgstr "資料夾"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog.lua
+#: bookorbit_catalog_bulk_download.lua bookorbit_catalog_lists.lua
+msgid "Format"
+msgstr "格式"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog_bulk_download.lua
+msgid "Files already there"
+msgstr "已存在的檔案"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog_bulk_download.lua
+msgid "Read-aloud EPUBs"
+msgstr "朗讀 EPUB"
+
+#: bookorbit_bulk_sheet.lua
+msgid "How"
+msgstr "方式"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Files already there are replaced"
+msgstr "已存在的檔案會被取代"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Replacing a book can move its place and highlights. Each old file stays until its new copy is complete."
+msgstr "取代一本書可能會移動它的位置和劃線。每個舊檔案會保留到新副本完成為止。"
+
+#: bookorbit_bulk_sheet.lua
+msgid "%1 is already on this device"
+msgid_plural "%1 are already on this device"
+msgstr[0] "%1 已在此裝置上"
+
+#: bookorbit_bulk_sheet.lua
+msgid "%1 has no format this reader opens"
+msgid_plural "%1 have no format this reader opens"
+msgstr[0] "%1 沒有此閱讀器可開啟的格式"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Downloading %1 of %2"
+msgstr "正在下載 %1 / %2"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog_bulk_download.lua
+msgid "Getting ready…"
+msgstr "準備中…"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog_bulk_download.lua
+#: bookorbit_catalog_download.lua bookorbit_download_sheet.lua
+msgid "Downloaded"
+msgstr "已下載"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Already here"
+msgstr "已在此處"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Skipped"
+msgstr "已略過"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog_bulk_download.lua
+msgid "Failed"
+msgstr "失敗"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Stop after this book"
+msgstr "在這本書後停止"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog_bulk_download.lua
+msgid "Stopping after this book…"
+msgstr "將在這本書後停止…"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog_bulk_download.lua
+msgid "%1, and %2 more"
+msgstr "%1，另外還有 %2 個"
+
+#: bookorbit_bulk_sheet.lua
+msgid "These did not download"
+msgstr "這些未能下載"
+
+#: bookorbit_bulk_sheet.lua
+msgid "Retry failed"
+msgstr "重試失敗的項目"
+
+#: bookorbit_bulk_sheet.lua
+msgid "View on device"
+msgstr "在裝置上查看"
+
+#: bookorbit_bulk_sheet.lua bookorbit_catalog_board.lua
+#: bookorbit_download_sheet.lua bookorbit_list_pages.lua
+#: bookorbit_signin_page.lua bookorbit_sync_sheet.lua
+msgid "Done"
+msgstr "完成"
+
+#: bookorbit_catalog.lua
+msgid "BookOrbit login failed. Check your KOReader credentials."
+msgstr "BookOrbit 登入失敗。請檢查你的 KOReader 認證資訊。"
+
+#: bookorbit_catalog.lua bookorbit_main_menu.lua bookorbit_signin_page.lua
+msgid "Could not reach the BookOrbit server: %1"
+msgstr "無法連上 BookOrbit 伺服器：%1"
+
+#: bookorbit_catalog.lua
+msgid "Could not reach the BookOrbit server."
+msgstr "無法連上 BookOrbit 伺服器。"
+
+#: bookorbit_catalog.lua
+msgid "Refreshing..."
+msgstr "重新整理中..."
+
+#: bookorbit_catalog.lua
+msgid "Filter: %1"
+msgstr "篩選：%1"
+
+#: bookorbit_catalog.lua
+msgid "Results page %1"
+msgstr "結果第 %1 頁"
+
+#: bookorbit_catalog.lua
+msgid "Loading..."
+msgstr "載入中..."
+
+#: bookorbit_catalog.lua
+msgid "BookOrbit server error (%1)."
+msgstr "BookOrbit 伺服器錯誤（%1）。"
+
+#: bookorbit_catalog.lua
+msgid "Could not reach the BookOrbit server. Check your connection."
+msgstr "無法連上 BookOrbit 伺服器。請檢查你的連線。"
+
+#: bookorbit_catalog.lua
+msgid "No libraries you can access."
+msgstr "你沒有可存取的書庫。"
+
+#: bookorbit_catalog.lua
+msgid "No collections yet."
+msgstr "尚無收藏。"
+
+#: bookorbit_catalog.lua
+msgid "No SmartScopes yet."
+msgstr "尚無 SmartScopes。"
+
+#: bookorbit_catalog.lua
+msgid "No authors found."
+msgstr "找不到作者。"
+
+#: bookorbit_catalog.lua
+msgid "No series found."
+msgstr "找不到系列。"
+
+#: bookorbit_catalog.lua
+msgid "No books match \"%1\"."
+msgstr "沒有書符合「%1」。"
+
+#: bookorbit_catalog.lua
+msgid "No books match these filters."
+msgstr "沒有書符合這些篩選條件。"
+
+#: bookorbit_catalog.lua
+msgid "No books here yet."
+msgstr "此處尚無書。"
+
+#: bookorbit_catalog.lua bookorbit_catalog_detail.lua
+#: bookorbit_catalog_lists.lua
+msgid "Opening %1…"
+msgstr "正在開啟 %1…"
+
+#: bookorbit_catalog.lua
+msgid "Filter this list"
+msgstr "篩選此清單"
+
+#: bookorbit_catalog.lua
+msgid "Part of a name"
+msgstr "名稱的一部分"
+
+#: bookorbit_catalog.lua
+msgid "Filter"
+msgstr "篩選"
+
+#: bookorbit_catalog.lua bookorbit_text_entry.lua
+msgid "Or press Enter on the keyboard"
+msgstr "或在鍵盤上按 Enter"
+
+#: bookorbit_catalog.lua
+msgid "Filtered by: %1"
+msgstr "篩選條件：%1"
+
+#: bookorbit_catalog.lua
+msgid "Show the whole list"
+msgstr "顯示完整清單"
+
+#: bookorbit_catalog.lua bookorbit_list_pages.lua
+msgid "Libraries"
+msgstr "書庫"
+
+#: bookorbit_catalog.lua bookorbit_catalog_lists.lua
+msgid "Opening books…"
+msgstr "正在開啟書籍…"
+
+#: bookorbit_catalog.lua
+msgid "No downloaded books are linked on this device yet"
+msgstr "此裝置上尚無已連結的已下載書籍"
+
+#: bookorbit_catalog.lua
+msgid "%1 search: %2"
+msgstr "%1 搜尋：%2"
+
+#: bookorbit_catalog.lua bookorbit_catalog_lists.lua
+msgid "Search: %1"
+msgstr "搜尋：%1"
+
+#: bookorbit_catalog.lua
+msgid "Search BookOrbit"
+msgstr "搜尋 BookOrbit"
+
+#: bookorbit_catalog.lua
+msgid "Search in %1"
+msgstr "在 %1 中搜尋"
+
+#: bookorbit_catalog.lua
+msgid "Title, author, series or ISBN"
+msgstr "書名、作者、系列或 ISBN"
+
+#: bookorbit_catalog.lua bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+#: bookorbit_detail_view.lua
+msgid "All"
+msgstr "全部"
+
+#: bookorbit_catalog.lua
+msgid "Order: %1"
+msgstr "排序：%1"
+
+#: bookorbit_catalog.lua bookorbit_main_menu.lua
+msgid "%1 (%2)"
+msgstr "%1（%2）"
+
+#: bookorbit_catalog.lua
+msgid "%1 book - Sort: %2"
+msgid_plural "%1 books - Sort: %2"
+msgstr[0] "%1 本書 - 排序：%2"
+
+#: bookorbit_catalog.lua
+msgid "Sort: %1"
+msgstr "排序：%1"
+
+#. TRANSLATORS: %1 is the line so far (count and sort), %2 the active filters.
+#: bookorbit_catalog.lua
+msgid "%1 - Filter: %2"
+msgstr "%1 - 篩選：%2"
+
+#: bookorbit_catalog.lua
+msgid "Read %1/%2 - %3"
+msgstr "已讀 %1/%2 - %3"
+
+#: bookorbit_catalog.lua
+msgid "Sort books"
+msgstr "排序書籍"
+
+#: bookorbit_catalog.lua
+msgid "%1 x %2"
+msgstr "%1 x %2"
+
+#: bookorbit_catalog.lua
+msgid "Grid (columns x rows)"
+msgstr "格線（欄 x 列）"
+
+#: bookorbit_catalog.lua
+msgid "Read status"
+msgstr "閱讀狀態"
+
+#: bookorbit_catalog.lua
+msgid "The books you selected"
+msgstr "你選取的書"
+
+#: bookorbit_catalog.lua bookorbit_catalog_bulk_download.lua
+#: bookorbit_catalog_lists.lua
+msgid "Selected books"
+msgstr "已選取的書"
+
+#: bookorbit_catalog.lua
+msgid "This page"
+msgstr "此頁"
+
+#: bookorbit_catalog.lua bookorbit_catalog_bulk_download.lua
+msgid "Current page"
+msgstr "目前頁面"
+
+#: bookorbit_catalog.lua
+msgid "Everything in this list"
+msgstr "此清單中的所有內容"
+
+#: bookorbit_catalog.lua bookorbit_catalog_bulk_download.lua
+msgid "Current list"
+msgstr "目前清單"
+
+#: bookorbit_catalog.lua
+msgid "View: List"
+msgstr "檢視：清單"
+
+#: bookorbit_catalog.lua
+msgid "View: Mosaic"
+msgstr "檢視：馬賽克"
+
+#: bookorbit_catalog.lua
+msgid "Titles: Hidden"
+msgstr "書名：隱藏"
+
+#: bookorbit_catalog.lua
+msgid "Titles: Shown"
+msgstr "書名：顯示"
+
+#: bookorbit_catalog.lua
+msgid "Refresh"
+msgstr "重新整理"
+
+#: bookorbit_catalog.lua
+msgid "Filter..."
+msgstr "篩選..."
+
+#: bookorbit_catalog.lua
+msgid "Clear filter"
+msgstr "清除篩選"
+
+#: bookorbit_catalog.lua bookorbit_catalog_bulk_download.lua
+#: bookorbit_catalog_lists.lua
+msgid "Select books"
+msgstr "選取書籍"
+
+#: bookorbit_catalog.lua bookorbit_catalog_lists.lua
+msgid "Download..."
+msgstr "下載..."
+
+#: bookorbit_catalog.lua
+msgid "Status: %1"
+msgstr "狀態：%1"
+
+#: bookorbit_catalog.lua
+msgid "Format: %1"
+msgstr "格式：%1"
+
+#: bookorbit_catalog.lua
+msgid "Grid: %1"
+msgstr "格線：%1"
+
+#: bookorbit_catalog.lua bookorbit_catalog_dashboard.lua
+msgid "Dashboard"
+msgstr "儀表板"
+
+#: bookorbit_catalog.lua bookorbit_menu_sheet.lua
+msgid "Close BookOrbit"
+msgstr "關閉 BookOrbit"
+
+#: bookorbit_catalog.lua
+msgid "This BookOrbit server does not support catalog edits."
+msgstr "此 BookOrbit 伺服器不支援目錄編輯。"
+
+#: bookorbit_catalog.lua
+msgid "Connect to see the rest of this list"
+msgstr "連線以查看此清單的其餘部分"
+
+#: bookorbit_catalog.lua
+msgid "Loading the next page…"
+msgstr "正在載入下一頁…"
+
+#: bookorbit_catalog_board.lua
+msgid "%1 widget does not fit at this interface size"
+msgid_plural "%1 widgets do not fit at this interface size"
+msgstr[0] "%1 個小工具在此介面大小下放不下"
+
+#: bookorbit_catalog_board.lua
+msgid "Tap a widget to move, resize or remove it"
+msgstr "點按小工具以移動、調整大小或移除它"
+
+#: bookorbit_catalog_board.lua
+msgid "Edit %1"
+msgstr "編輯 %1"
+
+#: bookorbit_catalog_board.lua
+msgid "Add widget"
+msgstr "新增小工具"
+
+#: bookorbit_catalog_board.lua bookorbit_catalog_lists.lua
+msgid "All books"
+msgstr "所有書"
+
+#: bookorbit_catalog_board.lua
+msgid "Wide"
+msgstr "寬"
+
+#: bookorbit_catalog_board.lua
+msgid "Size"
+msgstr "大小"
+
+#: bookorbit_catalog_board.lua
+msgid "Earlier"
+msgstr "較早"
+
+#: bookorbit_catalog_board.lua bookorbit_update_sheet.lua
+msgid "Later"
+msgstr "較晚"
+
+#: bookorbit_catalog_board.lua
+msgid "Page"
+msgstr "頁面"
+
+#: bookorbit_catalog_board.lua bookorbit_settings_page.lua
+msgid "Remove"
+msgstr "移除"
+
+#: bookorbit_catalog_board.lua
+msgid "Add a widget"
+msgstr "新增一個小工具"
+
+#: bookorbit_catalog_board.lua
+msgid "%1 widgets · %2 new"
+msgstr "%1 個小工具 · %2 個新的"
+
+#: bookorbit_catalog_board.lua bookorbit_settings_page.lua
+msgid "Reader"
+msgstr "閱讀器"
+
+#: bookorbit_catalog_board.lua
+msgid "Your book first, then your pile, highlight and shelves"
+msgstr "先是你的書，然後是你的書堆、劃線和書架"
+
+#: bookorbit_catalog_board.lua
+msgid "Year in reading, records and forecast up front"
+msgstr "年度閱讀、紀錄和預測在最前面"
+
+#: bookorbit_catalog_board.lua
+msgid "Pick back up, Up next and Want to read first"
+msgstr "先繼續閱讀、系列下一本和想讀"
+
+#: bookorbit_catalog_board.lua
+msgid "Set up your dashboard"
+msgstr "設定你的儀表板"
+
+#: bookorbit_catalog_board.lua
+msgid "Pick a starting layout. Each comes with four pages, Home, Insights, Library and Decor, that you can change any time: hold a widget to edit it."
+msgstr "挑選起始版面。每種版面都有四頁：首頁、洞察、書庫和裝飾，你可以隨時變更：長按小工具即可編輯它。"
+
+#: bookorbit_catalog_board.lua
+msgid "%1 comes with four pages"
+msgstr "%1 附有四頁"
+
+#: bookorbit_catalog_board.lua
+msgid "Start with %1"
+msgstr "從 %1 開始"
+
+#: bookorbit_catalog_board.lua
+msgid "Finding books..."
+msgstr "正在尋找書籍..."
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "EPUB first"
+msgstr "EPUB 優先"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "PDF first"
+msgstr "PDF 優先"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Comics first"
+msgstr "漫畫優先"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Skip existing"
+msgstr "略過已存在的"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Overwrite existing"
+msgstr "覆寫已存在的"
+
+#: bookorbit_catalog_bulk_download.lua bookorbit_catalog_lists.lua
+msgid "1 selected"
+msgid_plural "%1 selected"
+msgstr[0] "已選取 %1 個"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "%1 book selected"
+msgid_plural "%1 books selected"
+msgstr[0] "已選取 %1 本書"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Download selected"
+msgstr "下載已選取的"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Select this page"
+msgstr "選取此頁"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Clear the selection"
+msgstr "清除選取"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Done selecting"
+msgstr "完成選取"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "BookOrbit default"
+msgstr "BookOrbit 預設"
+
+#: bookorbit_catalog_bulk_download.lua bookorbit_detail_data.lua
+msgid "With narration"
+msgstr "附旁白"
+
+#: bookorbit_catalog_bulk_download.lua bookorbit_detail_data.lua
+msgid "Text only"
+msgstr "僅文字"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Saved in BookOrbit for this device. Books already here stay as they are."
+msgstr "已為此裝置儲存在 BookOrbit 中。已在此處的書保持不變。"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Whatever your BookOrbit settings say"
+msgstr "依你的 BookOrbit 設定而定"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Narration taken out, so books stay small"
+msgstr "已移除旁白，讓書保持小巧"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "The audio comes too"
+msgstr "音訊也會一起來"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Which file to take when a book has several"
+msgstr "當一本書有多個檔案時要取哪一個"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Can move a book's place and highlights"
+msgstr "可能會移動書的位置和劃線"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Download %1 book"
+msgid_plural "Download %1 books"
+msgstr[0] "下載 %1 本書"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "A bulk download is already running."
+msgstr "批次下載已在執行。"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "No books to download."
+msgstr "沒有書可下載。"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Could not prepare bulk download."
+msgstr "無法準備批次下載。"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Resuming previous bulk download..."
+msgstr "正在繼續先前的批次下載..."
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Could not load the selected books."
+msgstr "無法載入已選取的書。"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Loading list page %1..."
+msgstr "正在載入清單第 %1 頁..."
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Path conflict - using unique filename"
+msgstr "路徑衝突 - 使用唯一檔案名稱"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Checking book..."
+msgstr "正在檢查書籍..."
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Already on device - skipping"
+msgstr "已在裝置上 - 略過"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "No supported format - skipping"
+msgstr "沒有支援的格式 - 略過"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Loading book details..."
+msgstr "正在載入書籍詳細資料..."
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Could not load book details"
+msgstr "無法載入書籍詳細資料"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Already downloaded - skipping"
+msgstr "已下載 - 略過"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "File already exists - skipping"
+msgstr "檔案已存在 - 略過"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Download failed"
+msgstr "下載失敗"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Download complete"
+msgstr "下載完成"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Downloading - %1"
+msgstr "正在下載 - %1"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Downloading..."
+msgstr "正在下載..."
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Bulk download complete"
+msgstr "批次下載完成"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Bulk download stopped"
+msgstr "批次下載已停止"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Linked for sync"
+msgstr "已連結以進行同步"
+
+#: bookorbit_catalog_bulk_download.lua bookorbit_download_sheet.lua
+msgid "Already on this device"
+msgstr "已在此裝置上"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Already downloaded"
+msgstr "已下載"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Kept a file not from BookOrbit"
+msgstr "保留了非來自 BookOrbit 的檔案"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Saved under a new name"
+msgstr "已以新名稱儲存"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "No format this reader opens"
+msgstr "沒有此閱讀器可開啟的格式"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Stopped at the %1 page enumeration limit. Run it again to continue."
+msgstr "已在 %1 頁列舉上限停止。再次執行以繼續。"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "The book list could not be loaded to the end. Run it again to continue."
+msgstr "無法載入完整書籍清單。再次執行以繼續。"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Books whose file names clashed were saved with their BookOrbit ID added."
+msgstr "檔案名稱衝突的書已加上其 BookOrbit ID 儲存。"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Files not from BookOrbit were already there and were kept: %1"
+msgstr "非來自 BookOrbit 的檔案已存在並已保留：%1"
+
+#: bookorbit_catalog_bulk_download.lua
+msgid "Failed downloads"
+msgstr "下載失敗的項目"
+
+#: bookorbit_catalog_dashboard.lua
+msgid "Updating Home…"
+msgstr "正在更新首頁…"
+
+#: bookorbit_catalog_dashboard.lua
+msgid "Home needs a newer BookOrbit server. Showing the catalog instead."
+msgstr "首頁需要較新的 BookOrbit 伺服器。改為顯示目錄。"
+
+#: bookorbit_catalog_detail.lua
+msgid "%1 #%2"
+msgstr "%1 #%2"
+
+#: bookorbit_catalog_detail.lua
+msgid "%1 (text only)"
+msgstr "%1（僅文字）"
+
+#: bookorbit_catalog_detail.lua bookorbit_catalog_lists.lua
+msgctxt "Book field"
+msgid "Series"
+msgstr "系列"
+
+#: bookorbit_catalog_detail.lua bookorbit_detail_data.lua
+msgid "Publisher"
+msgstr "出版者"
+
+#: bookorbit_catalog_detail.lua bookorbit_detail_data.lua
+msgid "Published"
+msgstr "出版日期"
+
+#: bookorbit_catalog_detail.lua bookorbit_detail_data.lua
+#: bookorbit_main_menu.lua
+msgid "Language"
+msgstr "語言"
+
+#: bookorbit_catalog_detail.lua
+msgid "ISBN-13"
+msgstr "ISBN-13"
+
+#: bookorbit_catalog_detail.lua
+msgid "ISBN-10"
+msgstr "ISBN-10"
+
+#: bookorbit_catalog_detail.lua
+msgid "File"
+msgstr "檔案"
+
+#: bookorbit_catalog_detail.lua bookorbit_catalog_lists.lua
+#: bookorbit_detail_data.lua
+msgid "Added"
+msgstr "新增日期"
+
+#: bookorbit_catalog_detail.lua
+msgid "Connect to open this book"
+msgstr "連線以開啟這本書"
+
+#: bookorbit_catalog_detail.lua
+msgid "Opening the book…"
+msgstr "正在開啟這本書…"
+
+#: bookorbit_catalog_detail.lua
+msgid "Saved. It syncs when you're online"
+msgstr "已儲存。連上網路後會同步"
+
+#: bookorbit_catalog_detail.lua
+msgid "Connect to change this book"
+msgstr "連線以變更這本書"
+
+#: bookorbit_catalog_detail.lua
+msgid "Saving the read status…"
+msgstr "正在儲存閱讀狀態…"
+
+#: bookorbit_catalog_detail.lua
+msgid "Marked %1"
+msgstr "已標記為 %1"
+
+#: bookorbit_catalog_detail.lua
+msgid "Saving your rating…"
+msgstr "正在儲存你的評分…"
+
+#: bookorbit_catalog_detail.lua
+msgid "Rating cleared"
+msgstr "評分已清除"
+
+#: bookorbit_catalog_detail.lua
+msgid "Rating saved"
+msgstr "評分已儲存"
+
+#: bookorbit_catalog_detail.lua
+msgid "No supported format"
+msgstr "沒有支援的格式"
+
+#: bookorbit_catalog_detail.lua
+msgid "Download %1 - %2"
+msgstr "下載 %1 - %2"
+
+#: bookorbit_catalog_detail.lua
+msgid "Download (%1)"
+msgstr "下載（%1）"
+
+#: bookorbit_catalog_detail.lua
+msgid "unsupported"
+msgstr "不支援"
+
+#: bookorbit_catalog_detail.lua bookorbit_highlight_sheet.lua
+msgid "Book details"
+msgstr "書籍詳細資料"
+
+#: bookorbit_catalog_detail.lua
+msgid "Mark as unread"
+msgstr "標記為未讀"
+
+#: bookorbit_catalog_detail.lua
+msgid "Mark as read"
+msgstr "標記為已讀"
+
+#: bookorbit_catalog_detail.lua bookorbit_detail_data.lua
+#: bookorbit_detail_view.lua
+msgid "More by %1"
+msgstr "%1 的更多作品"
+
+#: bookorbit_catalog_detail.lua bookorbit_detail_data.lua
+msgid "More by this author"
+msgstr "這位作者的更多作品"
+
+#: bookorbit_catalog_detail.lua
+msgid "Open series"
+msgstr "開啟系列"
+
+#: bookorbit_catalog_detail.lua
+msgid "Highlights (%1)"
+msgstr "劃線（%1）"
+
+#: bookorbit_catalog_detail.lua
+msgid "Refresh from BookOrbit"
+msgstr "從 BookOrbit 重新整理"
+
+#: bookorbit_catalog_detail.lua
+msgid "Remove from device"
+msgstr "從裝置移除"
+
+#: bookorbit_catalog_detail.lua
+msgid "No highlights in this book yet"
+msgstr "這本書尚無劃線"
+
+#: bookorbit_catalog_download.lua
+msgid "Loading EPUB delivery preference..."
+msgstr "正在載入 EPUB 傳送偏好設定..."
+
+#: bookorbit_catalog_download.lua
+msgid "Saving EPUB delivery preference..."
+msgstr "正在儲存 EPUB 傳送偏好設定..."
+
+#: bookorbit_catalog_download.lua
+msgid "Loading book..."
+msgstr "正在載入書籍..."
+
+#: bookorbit_catalog_download.lua bookorbit_download_sheet.lua
+msgid "No file this reader can open"
+msgstr "沒有此閱讀器可開啟的檔案"
+
+#: bookorbit_catalog_download.lua
+msgid ""
+"Downloading:\n"
+"%1\n"
+"\n"
+"%2"
+msgstr "正在下載：
+%1
+
+%2"
+
+#: bookorbit_catalog_download.lua
+msgid "This book is not on this device. Connect to BookOrbit to download it."
+msgstr "這本書不在此裝置上。連上 BookOrbit 以下載它。"
+
+#: bookorbit_catalog_lists.lua
+msgid "Opening shelves…"
+msgstr "正在開啟書架…"
+
+#: bookorbit_catalog_lists.lua
+msgid "Shelves"
+msgstr "書架"
+
+#: bookorbit_catalog_lists.lua
+msgid "Searching for “%1”…"
+msgstr "正在搜尋「%1」…"
+
+#: bookorbit_catalog_lists.lua
+msgid "Searching..."
+msgstr "搜尋中..."
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+msgid "Series order"
+msgstr "系列順序"
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+msgid "Publication date"
+msgstr "出版日期"
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+msgid "Title"
+msgstr "書名"
+
+#: bookorbit_catalog_lists.lua bookorbit_detail_view.lua
+msgid "Last read"
+msgstr "上次閱讀"
+
+#: bookorbit_catalog_lists.lua
+msgid "Added to library"
+msgstr "新增至書庫"
+
+#: bookorbit_catalog_lists.lua
+msgid "First to last"
+msgstr "從第一本到最後一本"
+
+#: bookorbit_catalog_lists.lua
+msgid "Last to first"
+msgstr "從最後一本到第一本"
+
+#: bookorbit_catalog_lists.lua
+msgid "Newest"
+msgstr "最新"
+
+#: bookorbit_catalog_lists.lua
+msgid "Oldest"
+msgstr "最舊"
+
+#: bookorbit_catalog_lists.lua
+msgid "A–Z"
+msgstr "A–Z"
+
+#: bookorbit_catalog_lists.lua
+msgid "Z–A"
+msgstr "Z–A"
+
+#: bookorbit_catalog_lists.lua
+msgid "Oldest first"
+msgstr "最舊優先"
+
+#: bookorbit_catalog_lists.lua
+msgid "Recent first"
+msgstr "最近優先"
+
+#: bookorbit_catalog_lists.lua
+msgid "Still checking which books are on this device"
+msgstr "仍在檢查哪些書在此裝置上"
+
+#: bookorbit_catalog_lists.lua
+msgid "Sort and filter"
+msgstr "排序和篩選"
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+#: bookorbit_detail_view.lua
+msgid "Finished"
+msgstr "已讀完"
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+#: bookorbit_list_data.lua
+msgid "Reading"
+msgstr "閱讀中"
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+#: bookorbit_detail_data.lua
+msgid "Unread"
+msgstr "未讀"
+
+#: bookorbit_catalog_lists.lua
+msgid "Saved for this list"
+msgstr "已為此清單儲存"
+
+#: bookorbit_catalog_lists.lua
+msgid "All libraries"
+msgstr "所有書庫"
+
+#: bookorbit_catalog_lists.lua
+msgid "Any"
+msgstr "任何"
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+msgid "Author"
+msgstr "作者"
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+#: bookorbit_list_data.lua bookorbit_list_pages.lua
+msgid "Read"
+msgstr "已讀"
+
+#: bookorbit_catalog_lists.lua
+msgid "All series"
+msgstr "所有系列"
+
+#: bookorbit_catalog_lists.lua
+msgid "Everyone"
+msgstr "所有人"
+
+#: bookorbit_catalog_lists.lua
+msgctxt "Series filter"
+msgid "Finished"
+msgstr "已讀完"
+
+#: bookorbit_catalog_lists.lua
+msgctxt "Authors filter"
+msgid "Read"
+msgstr "已讀"
+
+#: bookorbit_catalog_lists.lua
+msgid "Reading now"
+msgstr "正在閱讀"
+
+#: bookorbit_catalog_lists.lua
+msgid "Most books"
+msgstr "書籍最多"
+
+#: bookorbit_catalog_lists.lua
+msgid "Name"
+msgstr "名稱"
+
+#: bookorbit_catalog_lists.lua
+msgid "Loading libraries…"
+msgstr "正在載入書庫…"
+
+#: bookorbit_catalog_lists.lua
+msgid "Marked %1 read. %2 could not be updated."
+msgstr "已將 %1 標記為已讀。%2 無法更新。"
+
+#: bookorbit_catalog_lists.lua
+msgid "Marked %1 read"
+msgstr "已將 %1 標記為已讀"
+
+#: bookorbit_catalog_lists.lua
+msgid "Marking %1 of %2 read…"
+msgstr "正在將 %1 / %2 標記為已讀…"
+
+#: bookorbit_catalog_lists.lua
+msgid "No books on this device yet"
+msgstr "此裝置上尚無書"
+
+#: bookorbit_catalog_lists.lua
+msgid "Connect to see your whole library. Books you download open here without Wi-Fi."
+msgstr "連線以查看你的完整書庫。你下載的書無需 Wi-Fi 即可在此開啟。"
+
+#: bookorbit_catalog_lists.lua bookorbit_list_pages.lua
+msgid "Nothing matches “%1”"
+msgstr "沒有內容符合「%1」"
+
+#: bookorbit_catalog_lists.lua
+msgid "Only the books on this device are searched while you are offline."
+msgstr "離線時只會搜尋此裝置上的書。"
+
+#: bookorbit_catalog_lists.lua
+msgid "Connect to see every author in your library."
+msgstr "連線以查看你書庫中的每位作者。"
+
+#: bookorbit_catalog_lists.lua
+msgid "No authors on this device"
+msgstr "此裝置上沒有作者"
+
+#: bookorbit_catalog_lists.lua
+msgid "Connect to see every series in your library."
+msgstr "連線以查看你書庫中的每個系列。"
+
+#: bookorbit_catalog_lists.lua
+msgid "No series on this device"
+msgstr "此裝置上沒有系列"
+
+#: bookorbit_catalog_lists.lua
+msgid "Connect to see your libraries, collections and scopes."
+msgstr "連線以查看你的書庫、收藏和範圍。"
+
+#: bookorbit_catalog_lists.lua
+msgid "No shelves on this device"
+msgstr "此裝置上沒有書架"
+
+#: bookorbit_catalog_lists.lua
+msgid "Connect to see the whole list."
+msgstr "連線以查看完整清單。"
+
+#: bookorbit_catalog_lists.lua
+msgid "None of these books are on this device"
+msgstr "這些書都不在此裝置上"
+
+#: bookorbit_catalog_lists.lua
+msgid "Try fewer words, or search the whole library from the header."
+msgstr "試著減少字詞，或從標頭搜尋完整書庫。"
+
+#: bookorbit_catalog_lists.lua
+msgid "Books you have not downloaded appear here."
+msgstr "你尚未下載的書會顯示在此。"
+
+#: bookorbit_catalog_lists.lua
+msgid "Clear filters"
+msgstr "清除篩選"
+
+#: bookorbit_catalog_lists.lua
+msgid "Every book here is on this device"
+msgstr "此處每本書都在此裝置上"
+
+#: bookorbit_catalog_lists.lua
+msgid "Clear a filter to see more."
+msgstr "清除篩選以查看更多。"
+
+#: bookorbit_catalog_lists.lua
+msgid "Nothing matches these filters"
+msgstr "沒有內容符合這些篩選條件"
+
+#: bookorbit_catalog_lists.lua
+msgid "Authors appear here as books are added to your libraries."
+msgstr "書籍新增至你的書庫時，作者會顯示在此。"
+
+#: bookorbit_catalog_lists.lua
+msgid "No authors yet"
+msgstr "尚無作者"
+
+#: bookorbit_catalog_lists.lua
+msgid "No series yet"
+msgstr "尚無系列"
+
+#: bookorbit_catalog_lists.lua
+msgid "Series appear here as books that belong to one are added."
+msgstr "屬於系列的書新增後，系列會顯示在此。"
+
+#: bookorbit_catalog_lists.lua
+msgid "Books you add to BookOrbit appear here."
+msgstr "你新增至 BookOrbit 的書會顯示在此。"
+
+#: bookorbit_catalog_lists.lua
+msgid "No books here yet"
+msgstr "此處尚無書"
+
+#: bookorbit_catalog_lists.lua
+msgid "Author A–Z"
+msgstr "作者 A–Z"
+
+#: bookorbit_catalog_lists.lua
+msgid "Title A–Z"
+msgstr "書名 A–Z"
+
+#: bookorbit_catalog_lists.lua bookorbit_catalog_util.lua
+msgid "Recently updated"
+msgstr "最近更新"
+
+#: bookorbit_catalog_lists.lua
+msgid "Author Z–A"
+msgstr "作者 Z–A"
+
+#: bookorbit_catalog_lists.lua
+msgid "Reverse series order"
+msgstr "反轉系列順序"
+
+#: bookorbit_catalog_lists.lua
+msgid "Title Z–A"
+msgstr "書名 Z–A"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 (oldest)"
+msgstr "%1（最舊）"
+
+#: bookorbit_catalog_lists.lua
+msgid "Publication date (oldest)"
+msgstr "出版日期（最舊）"
+
+#: bookorbit_catalog_lists.lua
+msgid "Publication date (newest)"
+msgstr "出版日期（最新）"
+
+#: bookorbit_catalog_lists.lua
+msgid "Not on device"
+msgstr "不在裝置上"
+
+#: bookorbit_catalog_lists.lua
+msgid "Name A–Z"
+msgstr "名稱 A–Z"
+
+#: bookorbit_catalog_lists.lua
+msgid "Name Z–A"
+msgstr "名稱 Z–A"
+
+#: bookorbit_catalog_lists.lua
+msgid "Books on this device"
+msgstr "此裝置上的書"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 author on this device"
+msgid_plural "%1 authors on this device"
+msgstr[0] "此裝置上有 %1 位作者"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 series on this device"
+msgid_plural "%1 series on this device"
+msgstr[0] "此裝置上有 %1 個系列"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 result for “%2” on this device"
+msgid_plural "%1 results for “%2” on this device"
+msgstr[0] "此裝置上有 %1 個「%2」的結果"
+
+#. TRANSLATORS: the same line where a small screen has no room for the searched words, which are shown below it.
+#: bookorbit_catalog_lists.lua
+msgid "%1 result on this device"
+msgid_plural "%1 results on this device"
+msgstr[0] "此裝置上有 %1 個結果"
+
+#. TRANSLATORS: a series with some of its books downloaded; %1 is how many are here, %2 how many it has.
+#: bookorbit_catalog_lists.lua
+msgid "%1 of %2 book on this device"
+msgid_plural "%1 of %2 books on this device"
+msgstr[0] "此裝置上有 %1 / %2 本書"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 book on this device"
+msgid_plural "%1 books on this device"
+msgstr[0] "此裝置上有 %1 本書"
+
+#: bookorbit_catalog_lists.lua
+msgid "Tap books to add or remove"
+msgstr "點按書籍以新增或移除"
+
+#: bookorbit_catalog_lists.lua
+msgid "Tap covers to add or remove"
+msgstr "點按封面以新增或移除"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 · last read first"
+msgstr "%1 · 上次閱讀優先"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 · oldest read first"
+msgstr "%1 · 最久未讀優先"
+
+#: bookorbit_catalog_lists.lua
+msgid "most books first"
+msgstr "書籍最多優先"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 author"
+msgid_plural "%1 authors"
+msgstr[0] "%1 位作者"
+
+#: bookorbit_catalog_lists.lua
+msgid "1 series"
+msgid_plural "%1 series"
+msgstr[0] "%1 個系列"
+
+#: bookorbit_catalog_lists.lua
+msgid "Pick a series"
+msgstr "挑選一個系列"
+
+#: bookorbit_catalog_lists.lua
+msgid "Pick an author"
+msgstr "挑選一位作者"
+
+#: bookorbit_catalog_lists.lua
+msgid "Their books become a shelf on Home"
+msgstr "他們的書會成為首頁上的書架"
+
+#: bookorbit_catalog_lists.lua
+msgid "Author · %1 in your library"
+msgstr "作者 · 你書庫中的 %1"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 results for “%2”"
+msgstr "「%2」有 %1 個結果"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 library"
+msgid_plural "%1 libraries"
+msgstr[0] "%1 個書庫"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 collection"
+msgid_plural "%1 collections"
+msgstr[0] "%1 個收藏"
+
+#: bookorbit_catalog_lists.lua
+msgid "%1 scope"
+msgid_plural "%1 scopes"
+msgstr[0] "%1 個範圍"
+
+#: bookorbit_catalog_lists.lua
+msgid "Its books become a shelf on Home"
+msgstr "它的書會成為首頁上的書架"
+
+#: bookorbit_catalog_lists.lua
+msgid "Pick a shelf"
+msgstr "挑選一個書架"
+
+#: bookorbit_catalog_lists.lua
+msgid "Standalone"
+msgstr "獨立作品"
+
+#: bookorbit_catalog_lists.lua
+msgid "Books %1 – %2"
+msgstr "第 %1 – %2 本書"
+
+#: bookorbit_catalog_lists.lua
+msgid "Mark read"
+msgstr "標記為已讀"
+
+#: bookorbit_catalog_offline.lua
+msgid "Waiting books"
+msgstr "等待中的書"
+
+#: bookorbit_catalog_util.lua
+msgid "Recently read"
+msgstr "最近閱讀"
+
+#: bookorbit_catalog_util.lua
+msgid "A-Z"
+msgstr "A-Z"
+
+#: bookorbit_catalog_util.lua
+msgid "Z-A"
+msgstr "Z-A"
+
+#: bookorbit_catalog_util.lua
+msgid "newest first"
+msgstr "最新優先"
+
+#: bookorbit_catalog_util.lua
+msgid "oldest first"
+msgstr "最舊優先"
+
+#: bookorbit_catalog_util.lua bookorbit_list_data.lua
+msgid "To read"
+msgstr "待讀"
+
+#: bookorbit_catalog_util.lua
+msgid "On hold"
+msgstr "擱置"
+
+#: bookorbit_catalog_util.lua bookorbit_list_data.lua
+msgid "Rereading"
+msgstr "重讀中"
+
+#: bookorbit_catalog_util.lua
+msgid "Skimmed"
+msgstr "略讀過"
+
+#: bookorbit_catalog_util.lua
+msgid "Abandoned"
+msgstr "已放棄"
+
+#: bookorbit_catalog_util.lua
+msgid "1 day ago"
+msgid_plural "%1 days ago"
+msgstr[0] "%1 天前"
+
+#: bookorbit_catalog_util.lua
+msgid "The download destination is outside the selected folder or contains a symbolic link."
+msgstr "下載目的地在所選資料夾之外，或包含符號連結。"
+
+#: bookorbit_catalog_util.lua
+msgid "Could not create a temporary download folder in the selected folder."
+msgstr "無法在所選資料夾中建立暫時下載資料夾。"
+
+#: bookorbit_catalog_util.lua
+msgid "The downloaded file failed its integrity check. Retry the download. The previous file was kept."
+msgstr "下載的檔案未通過完整性檢查。請重試下載。先前的檔案已保留。"
+
+#: bookorbit_catalog_util.lua
+msgid "The download was incomplete. Retry the download. The previous file was kept."
+msgstr "下載不完整。請重試下載。先前的檔案已保留。"
+
+#: bookorbit_catalog_util.lua
+msgid "The download exceeded its expected size. The previous file was kept."
+msgstr "下載超過預期大小。先前的檔案已保留。"
+
+#: bookorbit_catalog_util.lua
+msgid "Could not save the download. Check free space and folder permissions. The previous file was kept."
+msgstr "無法儲存下載。請檢查可用空間和資料夾權限。先前的檔案已保留。"
+
+#: bookorbit_catalog_widgets.lua
+msgid "No cover"
+msgstr "沒有封面"
+
+#: bookorbit_catalog_widgets.lua
+msgid "Loading cover"
+msgstr "正在載入封面"
+
+#: bookorbit_catalog_widgets.lua
+msgid "Cover unavailable"
+msgstr "封面無法使用"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "February"
+msgstr "2月"
+
+#. TRANSLATORS: each month as it reads inside a date, after a day number ("24 November"): use the form your language needs there, such as the genitive in Russian or lower case in Spanish.
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "January"
+msgstr "1月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "April"
+msgstr "4月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "March"
+msgstr "3月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "June"
+msgstr "6月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "May"
+msgstr "5月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "August"
+msgstr "8月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "July"
+msgstr "7月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "October"
+msgstr "10月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "September"
+msgstr "9月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "December"
+msgstr "12月"
+
+#: bookorbit_dates.lua
+msgctxt "Month in a date"
+msgid "November"
+msgstr "11月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Feb"
+msgstr "2月"
+
+#. TRANSLATORS: each short month as it reads inside a date ("24 Nov"), in the form your language needs there.
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Jan"
+msgstr "1月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Apr"
+msgstr "4月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Mar"
+msgstr "3月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Jun"
+msgstr "6月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "May"
+msgstr "5月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Aug"
+msgstr "8月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Jul"
+msgstr "7月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Oct"
+msgstr "10月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Sep"
+msgstr "9月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Dec"
+msgstr "12月"
+
+#: bookorbit_dates.lua
+msgctxt "Short month in a date"
+msgid "Nov"
+msgstr "11月"
+
+#. TRANSLATORS: %1 is the short month as it reads inside a date, %2 the day of the month.
+#: bookorbit_dates.lua
+msgctxt "Month and day"
+msgid "%1 %2"
+msgstr "%1月%2日"
+
+#: bookorbit_delivery.lua
+msgid "The server returned an invalid EPUB delivery preference. Reconnect and retry."
+msgstr "伺服器傳回無效的 EPUB 傳送偏好設定。請重新連線並重試。"
+
+#: bookorbit_delivery.lua
+msgid "Could not load the EPUB delivery default from BookOrbit. Reconnect and retry, or choose a variant for this download."
+msgstr "無法從 BookOrbit 載入 EPUB 傳送預設值。請重新連線並重試，或為此次下載選擇一個版本。"
+
+#: bookorbit_delivery.lua
+msgid "Could not migrate the EPUB delivery preference to BookOrbit. Reconnect and retry."
+msgstr "無法將 EPUB 傳送偏好設定移轉到 BookOrbit。請重新連線並重試。"
+
+#: bookorbit_delivery.lua
+msgid "This server cannot confirm support for the requested EPUB variant. Reconnect to a compatible server and retry."
+msgstr "此伺服器無法確認支援所要求的 EPUB 版本。請重新連線到相容的伺服器並重試。"
+
+#: bookorbit_delivery.lua
+msgid "Could not save the EPUB delivery preference in BookOrbit. Reconnect and retry."
+msgstr "無法在 BookOrbit 中儲存 EPUB 傳送偏好設定。請重新連線並重試。"
+
+#: bookorbit_delivery.lua
+msgid "This server does not support a server default. Update BookOrbit first."
+msgstr "此伺服器不支援伺服器預設值。請先更新 BookOrbit。"
+
+#: bookorbit_detail_data.lua
+msgid "Audiobook"
+msgstr "有聲書"
+
+#: bookorbit_detail_data.lua
+msgid "Read-along edition"
+msgstr "朗讀版"
+
+#: bookorbit_detail_data.lua
+msgid "%1 file"
+msgstr "%1 檔案"
+
+#: bookorbit_detail_data.lua
+msgid "Another edition"
+msgstr "另一個版本"
+
+#: bookorbit_detail_data.lua
+msgid "Main edition"
+msgstr "主要版本"
+
+#: bookorbit_detail_data.lua
+msgid "Main file"
+msgstr "主要檔案"
+
+#: bookorbit_detail_data.lua
+msgid "Also available"
+msgstr "也可取得"
+
+#: bookorbit_detail_data.lua
+msgid "Text only here; narration plays in BookOrbit"
+msgstr "此處僅文字；旁白在 BookOrbit 中播放"
+
+#: bookorbit_detail_data.lua
+msgid "Text only; narration in BookOrbit"
+msgstr "僅文字；旁白在 BookOrbit 中"
+
+#: bookorbit_detail_data.lua
+msgid "audiobook"
+msgstr "有聲書"
+
+#: bookorbit_detail_data.lua
+msgid "audiobook, %1"
+msgstr "有聲書，%1"
+
+#: bookorbit_detail_data.lua
+msgid "%1 format"
+msgstr "%1 格式"
+
+#: bookorbit_detail_data.lua
+msgid "Not for KOReader: %1. In BookOrbit."
+msgstr "不適用於 KOReader：%1。在 BookOrbit 中。"
+
+#: bookorbit_detail_data.lua
+msgid "Not for KOReader: %1"
+msgstr "不適用於 KOReader：%1"
+
+#: bookorbit_detail_data.lua
+msgid "Not for KOReader"
+msgstr "不適用於 KOReader"
+
+#: bookorbit_detail_data.lua
+msgid "Similar books"
+msgstr "相似書籍"
+
+#: bookorbit_detail_data.lua
+msgid "Book %1 of %2 · %3"
+msgstr "第 %1 / %2 本書 · %3"
+
+#: bookorbit_detail_data.lua
+msgid "Book %1 · %2"
+msgstr "第 %1 本書 · %2"
+
+#: bookorbit_detail_data.lua
+msgid "%1, %2 and %3 more"
+msgstr "%1、%2 和另外 %3 個"
+
+#: bookorbit_detail_data.lua
+msgid "%1 and %2 more"
+msgstr "%1 和另外 %2 個"
+
+#: bookorbit_detail_data.lua
+msgctxt "Book language"
+msgid "English"
+msgstr "英文"
+
+#: bookorbit_detail_data.lua
+msgctxt "Book language"
+msgid "Japanese"
+msgstr "日文"
+
+#: bookorbit_detail_data.lua
+msgctxt "Book language"
+msgid "French"
+msgstr "法文"
+
+#: bookorbit_detail_data.lua
+msgctxt "Book language"
+msgid "German"
+msgstr "德文"
+
+#: bookorbit_detail_data.lua
+msgctxt "Book language"
+msgid "Spanish"
+msgstr "西班牙文"
+
+#: bookorbit_detail_data.lua
+msgctxt "Book language"
+msgid "Italian"
+msgstr "義大利文"
+
+#: bookorbit_detail_data.lua
+msgctxt "Book language"
+msgid "Portuguese"
+msgstr "葡萄牙文"
+
+#: bookorbit_detail_data.lua
+msgctxt "Book language"
+msgid "Dutch"
+msgstr "荷蘭文"
+
+#. TRANSLATORS: %1 is the day of the month, %2 the short month as it reads inside a date, %3 the year.
+#: bookorbit_detail_data.lua
+msgctxt "Day, month and year"
+msgid "%1 %2 %3"
+msgstr "%1年%2月%3日"
+
+#: bookorbit_detail_data.lua
+msgid "ISBN"
+msgstr "ISBN"
+
+#: bookorbit_detail_data.lua
+msgid "Collection"
+msgstr "收藏"
+
+#: bookorbit_detail_data.lua
+msgid "Not downloaded"
+msgstr "未下載"
+
+#: bookorbit_detail_data.lua bookorbit_settings_page.lua
+msgid "None"
+msgstr "無"
+
+#: bookorbit_detail_data.lua
+msgid "Readable file"
+msgstr "可讀取的檔案"
+
+#: bookorbit_detail_data.lua
+msgid "Read again"
+msgstr "再次閱讀"
+
+#: bookorbit_detail_data.lua bookorbit_list_pages.lua
+msgid "Continue"
+msgstr "繼續"
+
+#: bookorbit_detail_data.lua
+msgid "Audiobook only"
+msgstr "僅有聲書"
+
+#: bookorbit_detail_data.lua
+msgid "Audiobook · listen in BookOrbit"
+msgstr "有聲書 · 在 BookOrbit 中聆聽"
+
+#: bookorbit_detail_data.lua
+msgid "No file KOReader can open"
+msgstr "沒有 KOReader 可開啟的檔案"
+
+#: bookorbit_detail_data.lua
+msgid "Unavailable"
+msgstr "無法使用"
+
+#: bookorbit_detail_data.lua
+msgctxt "Download"
+msgid "Waiting"
+msgstr "等待中"
+
+#: bookorbit_detail_data.lua
+msgid "Download when online"
+msgstr "連上網路時下載"
+
+#: bookorbit_detail_data.lua
+msgid "Download %1 · %2"
+msgstr "下載 %1 · %2"
+
+#: bookorbit_detail_data.lua
+msgid "Download · %1"
+msgstr "下載 · %1"
+
+#: bookorbit_detail_data.lua
+msgid "Download %1"
+msgstr "下載 %1"
+
+#: bookorbit_detail_data.lua
+msgid "p. %1 of %2"
+msgstr "第 %1 / %2 頁"
+
+#: bookorbit_detail_data.lua
+msgid "%1 / 1 page"
+msgid_plural "%1 / %2 pages"
+msgstr[0] "%1 / %2 頁"
+
+#: bookorbit_detail_data.lua
+msgid "Previous"
+msgstr "上一本"
+
+#: bookorbit_detail_data.lua bookorbit_detail_view.lua
+msgctxt "Next book"
+msgid "Next"
+msgstr "下一本"
+
+#: bookorbit_detail_data.lua
+msgid "1 page an hour"
+msgid_plural "%1 pages an hour"
+msgstr[0] "每小時 %1 頁"
+
+#: bookorbit_detail_data.lua
+msgid "%1 p/h"
+msgstr "%1 頁/小時"
+
+#: bookorbit_detail_view.lua bookorbit_download_sheet.lua
+#: bookorbit_update_sheet.lua
+msgid "Downloading"
+msgstr "正在下載"
+
+#: bookorbit_detail_view.lua bookorbit_list_pages.lua bookorbit_text_pages.lua
+msgid "Back"
+msgstr "返回"
+
+#: bookorbit_detail_view.lua
+msgid "Author unknown"
+msgstr "作者不詳"
+
+#: bookorbit_detail_view.lua
+msgid "%1 over 1 day"
+msgid_plural "%1 over %2 days"
+msgstr[0] "%1，歷時 %2 天"
+
+#: bookorbit_detail_view.lua
+msgid "Finished %1"
+msgstr "於 %1 讀完"
+
+#: bookorbit_detail_view.lua
+msgid "about %1 at your pace"
+msgstr "依你的速度約 %1"
+
+#: bookorbit_detail_view.lua
+msgid "about %1"
+msgstr "約 %1"
+
+#: bookorbit_detail_view.lua
+msgid "1 page"
+msgid_plural "%1 pages"
+msgstr[0] "%1 頁"
+
+#: bookorbit_detail_view.lua bookorbit_list_pages.lua
+msgid "Not started"
+msgstr "尚未開始"
+
+#: bookorbit_detail_view.lua
+msgid "Last read %1"
+msgstr "上次閱讀 %1"
+
+#: bookorbit_detail_view.lua
+msgid "Finish %1, %2"
+msgstr "完成 %1，%2"
+
+#: bookorbit_detail_view.lua
+msgid "Finish %1"
+msgstr "完成 %1"
+
+#: bookorbit_detail_view.lua
+msgid "Done %1"
+msgstr "已完成 %1"
+
+#: bookorbit_detail_view.lua bookorbit_main_menu.lua
+msgid "This book"
+msgstr "這本書"
+
+#: bookorbit_detail_view.lua
+msgid "Next: Book %1, %2"
+msgstr "下一本：第 %1 本書，%2"
+
+#: bookorbit_detail_view.lua bookorbit_list_data.lua bookorbit_list_pages.lua
+msgid "%1 of %2 read"
+msgstr "已讀 %1 / %2"
+
+#: bookorbit_detail_view.lua
+msgid "%1: %2 of %3 read"
+msgstr "%1：已讀 %2 / %3"
+
+#: bookorbit_detail_view.lua
+msgid "Next: Book %1"
+msgstr "下一本：第 %1 本書"
+
+#: bookorbit_detail_view.lua
+msgid "Connect to see the description."
+msgstr "連線以查看說明。"
+
+#: bookorbit_detail_view.lua
+msgid "No description yet."
+msgstr "尚無說明。"
+
+#: bookorbit_detail_view.lua
+msgid "Needs Wi-Fi"
+msgstr "需要 Wi-Fi"
+
+#: bookorbit_detail_view.lua
+msgid "Get"
+msgstr "取得"
+
+#: bookorbit_detail_view.lua
+msgid "Also in BookOrbit"
+msgstr "也在 BookOrbit 中"
+
+#: bookorbit_detail_view.lua
+msgid "Read the full description"
+msgstr "閱讀完整說明"
+
+#: bookorbit_detail_view.lua
+msgid "Read all"
+msgstr "閱讀全部"
+
+#: bookorbit_detail_view.lua
+msgid "Genres and tags"
+msgstr "類型和標籤"
+
+#: bookorbit_detail_view.lua
+msgid "Pace"
+msgstr "速度"
+
+#: bookorbit_detail_view.lua
+msgid "Reading days"
+msgstr "閱讀天數"
+
+#: bookorbit_detail_view.lua
+msgid "Time read"
+msgstr "閱讀時間"
+
+#: bookorbit_detail_view.lua
+msgid "Started"
+msgstr "開始日期"
+
+#. TRANSLATORS: %1 is the time read, shown bold; %2 the number of reading days; %3 and %4 dates.
+#: bookorbit_detail_view.lua
+msgid "%1 over 1 day, finished %3"
+msgid_plural "%1 over %2 days, finished %3"
+msgstr[0] "%1，歷時 %2 天，於 %3 讀完"
+
+#: bookorbit_detail_view.lua
+msgid "%1 over 1 day since %3"
+msgid_plural "%1 over %2 days since %3"
+msgstr[0] "%1，歷時 %2 天，自 %3 起"
+
+#: bookorbit_detail_view.lua
+msgid "%1 over 1 day since %3, last read %4"
+msgid_plural "%1 over %2 days since %3, last read %4"
+msgstr[0] "%1，歷時 %2 天，自 %3 起，上次閱讀 %4"
+
+#: bookorbit_detail_view.lua
+msgid "1 highlight"
+msgid_plural "%1 highlights"
+msgstr[0] "%1 個劃線"
+
+#: bookorbit_detail_view.lua
+msgid "Your highlights"
+msgstr "你的劃線"
+
+#: bookorbit_detail_view.lua
+msgid "Your reading on this device"
+msgstr "你在此裝置上的閱讀"
+
+#: bookorbit_detail_view.lua
+msgid "Formats"
+msgstr "格式"
+
+#: bookorbit_detail_view.lua bookorbit_text_entry.lua
+msgid "Clear"
+msgstr "清除"
+
+#: bookorbit_detail_view.lua
+msgid "Tap a star"
+msgstr "點按一顆星"
+
+#: bookorbit_detail_view.lua
+msgid "Your verdict"
+msgstr "你的評價"
+
+#: bookorbit_detail_view.lua
+msgid "Rating"
+msgstr "評分"
+
+#: bookorbit_detail_view.lua
+msgid "Status"
+msgstr "狀態"
+
+#: bookorbit_detail_view.lua
+msgid "Status · gray ones need Wi-Fi"
+msgstr "狀態 · 灰色的需要 Wi-Fi"
+
+#: bookorbit_detail_view.lua
+msgid "Book"
+msgstr "書籍"
+
+#: bookorbit_detail_view.lua
+msgid "More details"
+msgstr "更多詳細資料"
+
+#: bookorbit_diagnostics_page.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "Testing…"
+msgstr "測試中…"
+
+#: bookorbit_diagnostics_page.lua bookorbit_main_menu.lua
+#: bookorbit_settings_page.lua bookorbit_status_page.lua
+msgid "Connection works"
+msgstr "連線正常"
+
+#: bookorbit_diagnostics_page.lua
+msgid "Failed: %1"
+msgstr "失敗：%1"
+
+#: bookorbit_diagnostics_page.lua
+msgid "Rechecking…"
+msgstr "重新檢查中…"
+
+#: bookorbit_diagnostics_page.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "Done: every book was checked again"
+msgstr "完成：每本書都已再次檢查"
+
+#: bookorbit_diagnostics_page.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "Could not recheck: %1"
+msgstr "無法重新檢查：%1"
+
+#: bookorbit_diagnostics_page.lua
+msgid "Run from here"
+msgstr "從這裡執行"
+
+#: bookorbit_diagnostics_page.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "Everything the sync knows, for bug reports"
+msgstr "同步所知的一切，用於錯誤報告"
+
+#: bookorbit_diagnostics_page.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "Technical details"
+msgstr "技術詳細資料"
+
+#: bookorbit_dialog_ui.lua bookorbit_download_sheet.lua bookorbit_main_menu.lua
+#: bookorbit_settings_page.lua bookorbit_signin_page.lua
+msgid "Cancel"
+msgstr "取消"
+
+#: bookorbit_dialog_ui.lua
+msgid "OK"
+msgstr "確定"
+
+#: bookorbit_download_sheet.lua
+msgid "The ebook"
+msgstr "電子書"
+
+#: bookorbit_download_sheet.lua
+msgid "The ebook, for Kobo"
+msgstr "電子書，適用於 Kobo"
+
+#: bookorbit_download_sheet.lua
+msgid "Fixed pages"
+msgstr "固定頁面"
+
+#: bookorbit_download_sheet.lua
+msgid "The comic"
+msgstr "漫畫"
+
+#: bookorbit_download_sheet.lua
+msgid "Scanned pages"
+msgstr "掃描頁面"
+
+#: bookorbit_download_sheet.lua
+msgid "Read-along EPUB, text only"
+msgstr "朗讀 EPUB，僅文字"
+
+#: bookorbit_download_sheet.lua
+msgid "Narration taken out, %1"
+msgstr "已移除旁白，%1"
+
+#: bookorbit_download_sheet.lua
+msgid "Narration taken out, so it stays small"
+msgstr "已移除旁白，讓它保持小巧"
+
+#: bookorbit_download_sheet.lua
+msgid "Read-along EPUB with narration"
+msgstr "附旁白的朗讀 EPUB"
+
+#: bookorbit_download_sheet.lua
+msgid "Includes the audio"
+msgstr "包含音訊"
+
+#: bookorbit_download_sheet.lua
+msgid "Includes the audio, %1"
+msgstr "包含音訊，%1"
+
+#: bookorbit_download_sheet.lua
+msgid "Edition"
+msgstr "版本"
+
+#: bookorbit_download_sheet.lua
+msgid "Save to"
+msgstr "儲存至"
+
+#: bookorbit_download_sheet.lua
+msgid "File name"
+msgstr "檔案名稱"
+
+#: bookorbit_download_sheet.lua bookorbit_settings_page.lua
+msgid "Replace"
+msgstr "取代"
+
+#: bookorbit_download_sheet.lua
+msgid "Replacing it can move your place and highlights. The old copy stays until the new one is complete."
+msgstr "取代它可能會移動你的位置和劃線。舊副本會保留到新副本完成為止。"
+
+#: bookorbit_download_sheet.lua bookorbit_sync_sheet.lua
+#: bookorbit_update_sheet.lua
+msgid "Starting…"
+msgstr "開始中…"
+
+#: bookorbit_download_sheet.lua bookorbit_update_sheet.lua
+msgid "%1%"
+msgstr "%1%"
+
+#: bookorbit_download_sheet.lua
+msgid "Linked to BookOrbit, so your place and highlights sync."
+msgstr "已連結到 BookOrbit，因此你的位置和劃線會同步。"
+
+#: bookorbit_download_sheet.lua
+msgid "Saved, but not linked for sync yet. Open it, then use Sync now in the BookOrbit menu."
+msgstr "已儲存，但尚未連結以進行同步。開啟它，然後在 BookOrbit 選單中使用立即同步。"
+
+#: bookorbit_download_sheet.lua
+msgid "Saved to %1"
+msgstr "已儲存至 %1"
+
+#: bookorbit_download_sheet.lua
+msgid "The download did not finish"
+msgstr "下載未完成"
+
+#: bookorbit_download_sheet.lua bookorbit_update_sheet.lua
+msgid "Try again"
+msgstr "再試一次"
+
+#: bookorbit_download_sheet.lua bookorbit_update_sheet.lua
+msgid "Close"
+msgstr "關閉"
+
+#: bookorbit_download_sheet.lua
+msgid "Getting that edition…"
+msgstr "正在取得該版本…"
+
+#: bookorbit_download_sheet.lua
+msgid "Saved as .%1 in %2"
+msgstr "已儲存為 .%1，位於 %2"
+
+#: bookorbit_download_sheet.lua bookorbit_main_menu.lua
+#: bookorbit_settings_page.lua
+msgid "Save"
+msgstr "儲存"
+
+#: bookorbit_highlight_diagnostics.lua bookorbit_main_menu.lua
+msgid "never"
+msgstr "從未"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "%1 uploaded, %2 applied, %3 deleted, %4 failed, %5 skipped"
+msgstr "已上傳 %1 個，已套用 %2 個，已刪除 %3 個，失敗 %4 個，已略過 %5 個"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "%1, %2 not synced (different copy)"
+msgstr "%1，%2 未同步（不同副本）"
+
+#: bookorbit_highlight_diagnostics.lua bookorbit_main_menu.lua
+msgid "%1 at %2"
+msgstr "%1，於 %2"
+
+#: bookorbit_highlight_diagnostics.lua bookorbit_highlight_summary.lua
+#: bookorbit_main_menu.lua
+msgid "none"
+msgstr "無"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "%1 uploaded, %2 applied, %3 deleted, %4 failed"
+msgstr "已上傳 %1 個，已套用 %2 個，已刪除 %3 個，失敗 %4 個"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "pending"
+msgstr "待處理"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "two-way sync off"
+msgstr "雙向同步已關閉"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "no reader book"
+msgstr "沒有閱讀器書籍"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "not synced: this copy differs from BookOrbit's file"
+msgstr "未同步：此副本與 BookOrbit 的檔案不同"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "matched, sync scheduled"
+msgstr "已配對，已排程同步"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "unmatched, retrying match"
+msgstr "未配對，正在重試配對"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "unmatched, sync scheduled"
+msgstr "未配對，已排程同步"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "matched, idle"
+msgstr "已配對，閒置"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "unmatched, skipped"
+msgstr "未配對，已略過"
+
+#: bookorbit_highlight_diagnostics.lua
+msgid "unmatched, idle"
+msgstr "未配對，閒置"
+
+#: bookorbit_highlight_summary.lua
+msgid "Failed: %1. Skipped: %2."
+msgstr "失敗：%1。已略過：%2。"
+
+#: bookorbit_highlight_summary.lua
+msgid "Bookmarks: %1 uploaded, %2 applied, %3 deleted."
+msgstr "書籤：已上傳 %1 個，已套用 %2 個，已刪除 %3 個。"
+
+#: bookorbit_highlight_summary.lua
+msgid "Bookmarks failed: %1."
+msgstr "書籤失敗：%1。"
+
+#: bookorbit_highlight_summary.lua
+msgid "%1 closed book(s) updated."
+msgstr "已更新 %1 本已關閉的書。"
+
+#: bookorbit_highlight_summary.lua
+msgid "%1 book(s) skipped: the copy on this device is a different file from the one in BookOrbit."
+msgstr "已略過 %1 本書：此裝置上的副本與 BookOrbit 中的檔案不同。"
+
+#: bookorbit_list_data.lua
+msgid "with audio"
+msgstr "附音訊"
+
+#: bookorbit_list_data.lua
+msgctxt "Read status"
+msgid "rereading"
+msgstr "重讀中"
+
+#: bookorbit_list_data.lua
+msgid "%1 and others"
+msgstr "%1 和其他"
+
+#: bookorbit_list_data.lua
+msgid "All %1 read"
+msgstr "全部 %1 已讀"
+
+#: bookorbit_list_data.lua
+msgctxt "Percent read"
+msgid "%1 read"
+msgstr "已讀 %1"
+
+#: bookorbit_list_data.lua
+msgid "all %1"
+msgstr "全部 %1"
+
+#: bookorbit_list_data.lua
+msgctxt "Books read"
+msgid "read"
+msgstr "已讀"
+
+#: bookorbit_list_data.lua bookorbit_list_pages.lua
+msgid "%1 reading"
+msgstr "正在閱讀 %1"
+
+#: bookorbit_list_data.lua
+msgid "Reading %1 of %2"
+msgstr "正在閱讀 %1 / %2"
+
+#: bookorbit_list_data.lua bookorbit_list_pages.lua
+msgid "%1 read"
+msgstr "已讀 %1"
+
+#: bookorbit_list_pages.lua
+msgid "1 more shelf has no books on this device"
+msgid_plural "%1 more shelves have no books on this device"
+msgstr[0] "另外 %1 個書架在此裝置上沒有書"
+
+#: bookorbit_list_pages.lua
+msgid "%1 in progress"
+msgstr "%1 進行中"
+
+#: bookorbit_list_pages.lua
+msgid "Up next"
+msgstr "下一本"
+
+#: bookorbit_list_pages.lua
+msgid "Up next · Book %1"
+msgstr "下一本 · 第 %1 本書"
+
+#: bookorbit_list_pages.lua
+msgid "Start book"
+msgstr "開始這本書"
+
+#: bookorbit_list_pages.lua
+msgid "Start book %1"
+msgstr "開始第 %1 本書"
+
+#: bookorbit_list_pages.lua
+msgid "Reading order"
+msgstr "閱讀順序"
+
+#: bookorbit_list_pages.lua
+msgid "%1 on this device"
+msgstr "%1 在此裝置上"
+
+#: bookorbit_list_pages.lua
+msgid "None on this device yet"
+msgstr "此裝置上尚無"
+
+#: bookorbit_list_pages.lua
+msgid "Born %1"
+msgstr "出生於 %1"
+
+#: bookorbit_list_pages.lua
+msgid "born %1"
+msgstr "出生於 %1"
+
+#: bookorbit_list_pages.lua
+msgid "Download all %1"
+msgstr "下載全部 %1"
+
+#: bookorbit_list_pages.lua
+msgid "Full bio"
+msgstr "完整簡介"
+
+#: bookorbit_list_pages.lua
+msgid "Everything %1"
+msgstr "%1 的所有內容"
+
+#: bookorbit_list_pages.lua
+msgid "Authors %1"
+msgstr "作者 %1"
+
+#: bookorbit_list_pages.lua
+msgid "Series %1"
+msgstr "系列 %1"
+
+#: bookorbit_list_pages.lua
+msgid "Books %1"
+msgstr "書籍 %1"
+
+#: bookorbit_list_pages.lua
+msgid "Check the spelling, or try fewer or different words."
+msgstr "檢查拼字，或試著減少或更換字詞。"
+
+#: bookorbit_list_pages.lua
+msgid "Sort by"
+msgstr "排序方式"
+
+#: bookorbit_list_pages.lua
+msgid "Show"
+msgstr "顯示"
+
+#: bookorbit_list_pages.lua
+msgid "Reset to defaults"
+msgstr "重設為預設值"
+
+#: bookorbit_list_pages.lua
+msgid "Saved for every list"
+msgstr "已為每個清單儲存"
+
+#: bookorbit_list_pages.lua
+msgid "Jump to"
+msgstr "跳到"
+
+#: bookorbit_list_view.lua
+msgid "Page %1"
+msgstr "第 %1 頁"
+
+#: bookorbit_list_view.lua
+msgid "reading"
+msgstr "閱讀中"
+
+#: bookorbit_list_view.lua
+msgid "Updates as books change"
+msgstr "隨書籍變更而更新"
+
+#. TRANSLATORS: how many items are selected; %1 is the count, shown bold.
+#: bookorbit_list_view.lua
+msgid "%1 selected"
+msgid_plural "%1 selected"
+msgstr[0] "已選取 %1 個"
+
+#: bookorbit_list_view.lua
+msgid "of %1"
+msgstr "/ %1"
+
+#: bookorbit_list_view.lua
+msgid "First"
+msgstr "第一個"
+
+#: bookorbit_list_view.lua
+msgid "Last"
+msgstr "最後一個"
+
+#: bookorbit_main_menu.lua bookorbit_settings_page.lua
+msgid "Off"
+msgstr "關閉"
+
+#: bookorbit_main_menu.lua
+msgid "On"
+msgstr "開啟"
+
+#: bookorbit_main_menu.lua bookorbit_update_sheet.lua
+msgid "unknown"
+msgstr "未知"
+
+#: bookorbit_main_menu.lua
+msgid "%1, %2 string"
+msgid_plural "%1, %2 strings"
+msgstr[0] "%1，%2 個字串"
+
+#: bookorbit_main_menu.lua
+msgid "English"
+msgstr "英文"
+
+#. TRANSLATORS: %1 is KOReader's language code, such as de or pt_BR.
+#: bookorbit_main_menu.lua
+msgid "%1, no plugin translation"
+msgstr "%1，沒有外掛翻譯"
+
+#: bookorbit_main_menu.lua
+msgid "Device ID"
+msgstr "裝置 ID"
+
+#: bookorbit_main_menu.lua
+msgid "Plugin"
+msgstr "外掛"
+
+#: bookorbit_main_menu.lua
+msgid "Latest plugin"
+msgstr "最新外掛"
+
+#: bookorbit_main_menu.lua bookorbit_settings_page.lua
+msgid "Account"
+msgstr "帳戶"
+
+#: bookorbit_main_menu.lua bookorbit_settings_page.lua
+#: bookorbit_signin_page.lua
+msgid "Server"
+msgstr "伺服器"
+
+#: bookorbit_main_menu.lua
+msgid "not set"
+msgstr "未設定"
+
+#: bookorbit_main_menu.lua bookorbit_signin_page.lua
+msgid "Username"
+msgstr "使用者名稱"
+
+#: bookorbit_main_menu.lua
+msgid "Login"
+msgstr "登入"
+
+#: bookorbit_main_menu.lua
+msgid "configured"
+msgstr "已設定"
+
+#: bookorbit_main_menu.lua
+msgid "not configured"
+msgstr "未設定"
+
+#: bookorbit_main_menu.lua
+msgid "Last error"
+msgstr "上次錯誤"
+
+#: bookorbit_main_menu.lua
+msgid "Last results"
+msgstr "上次結果"
+
+#: bookorbit_main_menu.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "Test connection"
+msgstr "測試連線"
+
+#: bookorbit_main_menu.lua
+msgid "Last sync"
+msgstr "上次同步"
+
+#: bookorbit_main_menu.lua
+msgid "Last sweep"
+msgstr "上次掃描"
+
+#: bookorbit_main_menu.lua
+msgid "Matched local books"
+msgstr "已配對的本機書籍"
+
+#: bookorbit_main_menu.lua
+msgid "Unmatched local books"
+msgstr "未配對的本機書籍"
+
+#: bookorbit_main_menu.lua
+msgid "Auto sync"
+msgstr "自動同步"
+
+#: bookorbit_main_menu.lua bookorbit_settings_page.lua
+msgid "Two-way highlights & bookmarks"
+msgstr "劃線與書籤雙向同步"
+
+#: bookorbit_main_menu.lua
+msgid "Skip offline auto-sync"
+msgstr "略過離線自動同步"
+
+#: bookorbit_main_menu.lua
+msgid "Current sync"
+msgstr "目前同步"
+
+#: bookorbit_main_menu.lua
+msgid "Current sync started"
+msgstr "目前同步開始時間"
+
+#: bookorbit_main_menu.lua
+msgid "Next sync"
+msgstr "下次同步"
+
+#: bookorbit_main_menu.lua
+msgid "Pending syncs"
+msgstr "待處理同步"
+
+#: bookorbit_main_menu.lua
+msgid "Pending lifecycle syncs"
+msgstr "待處理生命週期同步"
+
+#: bookorbit_main_menu.lua
+msgid "Parked lifecycle syncs"
+msgstr "擱置的生命週期同步"
+
+#: bookorbit_main_menu.lua
+msgid "Lifecycle sync storage"
+msgstr "生命週期同步儲存空間"
+
+#: bookorbit_main_menu.lua bookorbit_text_pages.lua
+msgid "Highlights"
+msgstr "劃線"
+
+#: bookorbit_main_menu.lua
+msgid "Open highlights"
+msgstr "開啟劃線"
+
+#: bookorbit_main_menu.lua
+msgid "Highlight apply retry"
+msgstr "劃線套用重試"
+
+#: bookorbit_main_menu.lua
+msgid "Last highlight sync"
+msgstr "上次劃線同步"
+
+#: bookorbit_main_menu.lua
+msgid "Last bookmark sync"
+msgstr "上次書籤同步"
+
+#: bookorbit_main_menu.lua
+msgid "Retry highlight sync"
+msgstr "重試劃線同步"
+
+#: bookorbit_main_menu.lua
+msgid "Retry open-book match"
+msgstr "重試開啟書籍配對"
+
+#: bookorbit_main_menu.lua
+msgid "Recheck all book matches"
+msgstr "重新檢查所有書籍配對"
+
+#: bookorbit_main_menu.lua bookorbit_settings_page.lua
+msgid "Check for update"
+msgstr "檢查更新"
+
+#: bookorbit_main_menu.lua
+msgid "Run"
+msgstr "執行"
+
+#: bookorbit_main_menu.lua
+msgid "Set the BookOrbit server address first."
+msgstr "請先設定 BookOrbit 伺服器位址。"
+
+#: bookorbit_main_menu.lua
+msgid "No server address"
+msgstr "沒有伺服器位址"
+
+#: bookorbit_main_menu.lua bookorbit_menu_sheet.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "Not signed in"
+msgstr "未登入"
+
+#: bookorbit_main_menu.lua
+msgid "Testing the connection…"
+msgstr "正在測試連線…"
+
+#: bookorbit_main_menu.lua bookorbit_settings_page.lua
+msgid "Connection failed: %1"
+msgstr "連線失敗：%1"
+
+#: bookorbit_main_menu.lua
+msgid "Not reachable"
+msgstr "無法連上"
+
+#: bookorbit_main_menu.lua bookorbit_menu_sheet.lua bookorbit_settings_page.lua
+msgid "Settings"
+msgstr "設定"
+
+#: bookorbit_main_menu.lua
+msgid "Stopped"
+msgstr "已停止"
+
+#: bookorbit_main_menu.lua
+msgid "Another sync is running"
+msgstr "另一個同步正在執行"
+
+#: bookorbit_main_menu.lua
+msgid "Not in your BookOrbit library"
+msgstr "不在你的 BookOrbit 書庫中"
+
+#: bookorbit_main_menu.lua
+msgid "Could not read this book"
+msgstr "無法讀取這本書"
+
+#: bookorbit_main_menu.lua
+msgid "Stop syncing?"
+msgstr "要停止同步嗎？"
+
+#: bookorbit_main_menu.lua
+msgid "What has synced so far is kept. The rest syncs next time."
+msgstr "已同步的內容會保留。其餘會在下次同步。"
+
+#: bookorbit_main_menu.lua
+msgid "Stop"
+msgstr "停止"
+
+#: bookorbit_main_menu.lua bookorbit_sweep.lua
+msgid "Rechecking"
+msgstr "重新檢查中"
+
+#: bookorbit_main_menu.lua bookorbit_menu_sheet.lua bookorbit_sweep.lua
+msgid "Starting"
+msgstr "開始中"
+
+#: bookorbit_main_menu.lua
+msgid "Sync stopped: %1"
+msgstr "同步已停止：%1"
+
+#: bookorbit_main_menu.lua bookorbit_sweep.lua
+msgid "Books rechecked"
+msgstr "已重新檢查的書"
+
+#: bookorbit_main_menu.lua bookorbit_sweep.lua
+msgid "Library synced"
+msgstr "書庫已同步"
+
+#: bookorbit_main_menu.lua
+msgid "Turn on KOReader's Gestures plugin first: Settings, Taps and gestures."
+msgstr "請先開啟 KOReader 的 Gestures 外掛：設定、點按與手勢。"
+
+#: bookorbit_main_menu.lua bookorbit_signin_page.lua
+msgid "The address you open BookOrbit at in a browser."
+msgstr "你在瀏覽器中開啟 BookOrbit 的位址。"
+
+#: bookorbit_main_menu.lua
+msgid "Switching servers signs you out and removes any saved custom headers."
+msgstr "切換伺服器會將你登出，並移除任何已儲存的自訂標頭。"
+
+#: bookorbit_main_menu.lua
+msgid "Changing the server address removes saved custom headers."
+msgstr "變更伺服器位址會移除已儲存的自訂標頭。"
+
+#: bookorbit_main_menu.lua bookorbit_signin_page.lua
+msgid "Server address"
+msgstr "伺服器位址"
+
+#: bookorbit_main_menu.lua bookorbit_signin_page.lua
+msgid "Enter a valid http:// or https:// server address."
+msgstr "輸入有效的 http:// 或 https:// 伺服器位址。"
+
+#: bookorbit_main_menu.lua
+msgid "Server set to %1"
+msgstr "伺服器已設定為 %1"
+
+#: bookorbit_main_menu.lua
+msgid "Logged in to BookOrbit."
+msgstr "已登入 BookOrbit。"
+
+#: bookorbit_main_menu.lua
+msgid "Login failed. Create or check your KOReader credentials in BookOrbit web settings."
+msgstr "登入失敗。請在 BookOrbit 網頁設定中建立或檢查你的 KOReader 認證資訊。"
+
+#: bookorbit_main_menu.lua
+msgid "Signed in to BookOrbit"
+msgstr "已登入 BookOrbit"
+
+#: bookorbit_menu_sheet.lua
+msgid "This list"
+msgstr "此清單"
+
+#: bookorbit_menu_sheet.lua
+msgid "Here"
+msgstr "這裡"
+
+#: bookorbit_menu_sheet.lua
+msgid ", changes saved here"
+msgstr "，此處儲存的變更"
+
+#: bookorbit_menu_sheet.lua
+msgid "Just now"
+msgstr "剛剛"
+
+#: bookorbit_menu_sheet.lua
+msgid "1 waiting"
+msgid_plural "%1 waiting"
+msgstr[0] "%1 個等待中"
+
+#: bookorbit_menu_sheet.lua
+msgid "Wi-Fi is off"
+msgstr "Wi-Fi 已關閉"
+
+#: bookorbit_menu_sheet.lua
+msgid "Nothing waiting"
+msgstr "沒有等待中的項目"
+
+#. TRANSLATORS: title of the sync tile at the top of the menu, which is narrow: keep it short, a noun is fine.
+#: bookorbit_menu_sheet.lua
+msgctxt "Menu tile"
+msgid "Sync now"
+msgstr "立即同步"
+
+#: bookorbit_menu_sheet.lua
+msgid "Customize"
+msgstr "自訂"
+
+#: bookorbit_menu_sheet.lua
+msgid "Edit Home"
+msgstr "編輯首頁"
+
+#: bookorbit_menu_sheet.lua
+msgid "Your board"
+msgstr "你的看板"
+
+#: bookorbit_menu_sheet.lua
+msgid "Back to book"
+msgstr "回到書籍"
+
+#: bookorbit_menu_sheet.lua
+msgid "Files"
+msgstr "檔案"
+
+#: bookorbit_menu_sheet.lua
+msgid "File browser"
+msgstr "檔案瀏覽器"
+
+#: bookorbit_menu_sheet.lua
+msgid "Close this book and open KOReader files"
+msgstr "關閉這本書並開啟 KOReader 檔案"
+
+#: bookorbit_menu_sheet.lua
+msgid "Sort, filter and view"
+msgstr "排序、篩選和檢視"
+
+#: bookorbit_menu_sheet.lua
+msgid "Opening, sync, Home, downloads"
+msgstr "開啟、同步、首頁、下載"
+
+#: bookorbit_menu_sheet.lua bookorbit_status_page.lua
+msgid "1 change waiting to send"
+msgid_plural "%1 changes waiting to send"
+msgstr[0] "%1 個變更等待傳送"
+
+#: bookorbit_menu_sheet.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "The last sync did not finish"
+msgstr "上次同步未完成"
+
+#: bookorbit_menu_sheet.lua bookorbit_settings_page.lua
+msgid "All synced"
+msgstr "全部已同步"
+
+#: bookorbit_menu_sheet.lua bookorbit_settings_page.lua
+#: bookorbit_status_page.lua
+msgid "Not synced yet"
+msgstr "尚未同步"
+
+#: bookorbit_menu_sheet.lua
+msgid "Help & about"
+msgstr "說明與關於"
+
+#: bookorbit_menu_sheet.lua bookorbit_settings_page.lua
+msgid "Version %1"
+msgstr "版本 %1"
+
+#: bookorbit_menu_sheet.lua bookorbit_settings_page.lua
+msgid "Version %1 is ready"
+msgstr "版本 %1 已就緒"
+
+#: bookorbit_menu_sheet.lua
+msgid "Update"
+msgstr "更新"
+
+#: bookorbit_menu_sheet.lua bookorbit_update_sheet.lua
+msgid "BookOrbit %1 is ready"
+msgstr "BookOrbit %1 已就緒"
+
+#: bookorbit_menu_sheet.lua
+msgid "Takes a few seconds, then KOReader restarts"
+msgstr "需要幾秒鐘，然後 KOReader 會重新啟動"
+
+#: bookorbit_menu_sheet.lua
+msgid "Go to"
+msgstr "前往"
+
+#: bookorbit_progress_sync.lua
+msgid "Could not sync progress with BookOrbit"
+msgstr "無法與 BookOrbit 同步進度"
+
+#: bookorbit_progress_sync.lua
+msgid "Now at %1, from %2"
+msgstr "現在位於 %1，來自 %2"
+
+#: bookorbit_progress_sync.lua
+msgid "Now at %1"
+msgstr "現在位於 %1"
+
+#: bookorbit_progress_sync.lua main.lua
+msgid "No book is open"
+msgstr "沒有開啟的書"
+
+#: bookorbit_progress_sync.lua main.lua
+msgid "The open book changed. Sync again"
+msgstr "開啟的書已變更。請再次同步"
+
+#: bookorbit_progress_sync.lua
+msgid "Could not check BookOrbit's position"
+msgstr "無法檢查 BookOrbit 的位置"
+
+#: bookorbit_progress_sync.lua
+msgid "Kept your place. BookOrbit is further ahead."
+msgstr "已保留你的位置。BookOrbit 的進度較前面。"
+
+#: bookorbit_progress_sync.lua
+msgid "Progress sent to BookOrbit"
+msgstr "進度已傳送至 BookOrbit"
+
+#: bookorbit_progress_sync.lua
+msgid "BookOrbit has no position for this book yet"
+msgstr "BookOrbit 尚無這本書的位置"
+
+#: bookorbit_progress_sync.lua
+msgid "Already in sync"
+msgstr "已同步"
+
+#: bookorbit_progress_sync.lua
+msgid "Not available"
+msgstr "無法使用"
+
+#: bookorbit_progress_sync.lua
+msgid "Never"
+msgstr "從未"
+
+#: bookorbit_settings_page.lua
+msgid "no shortcut"
+msgstr "沒有捷徑"
+
+#: bookorbit_settings_page.lua
+msgid "At startup"
+msgstr "啟動時"
+
+#: bookorbit_settings_page.lua
+msgid "BookOrbit is home"
+msgstr "BookOrbit 是首頁"
+
+#: bookorbit_settings_page.lua
+msgid "File browser first"
+msgstr "先顯示檔案瀏覽器"
+
+#: bookorbit_settings_page.lua
+msgid "Automatic"
+msgstr "自動"
+
+#: bookorbit_settings_page.lua
+msgid "By hand"
+msgstr "手動"
+
+#: bookorbit_settings_page.lua
+msgid "ask before jumping"
+msgstr "跳轉前詢問"
+
+#: bookorbit_settings_page.lua
+msgid "jump to newer"
+msgstr "跳到較新的位置"
+
+#: bookorbit_settings_page.lua
+msgid "stay put"
+msgstr "留在原地"
+
+#: bookorbit_settings_page.lua
+msgid "%1 layout, %2 size"
+msgstr "%1 版面，%2 大小"
+
+#: bookorbit_settings_page.lua
+msgid "Opening BookOrbit"
+msgstr "正在開啟 BookOrbit"
+
+#: bookorbit_settings_page.lua
+msgid "Downloads"
+msgstr "下載"
+
+#: bookorbit_settings_page.lua
+msgid "Custom headers"
+msgstr "自訂標頭"
+
+#: bookorbit_settings_page.lua
+msgid "About & updates"
+msgstr "關於與更新"
+
+#: bookorbit_settings_page.lua
+msgid "Shortcut"
+msgstr "捷徑"
+
+#: bookorbit_settings_page.lua
+msgid "1 change waiting"
+msgid_plural "%1 changes waiting"
+msgstr[0] "%1 個變更等待中"
+
+#: bookorbit_settings_page.lua
+msgid "Help"
+msgstr "說明"
+
+#: bookorbit_settings_page.lua
+msgid "Open BookOrbit from the menu bar or your shortcut"
+msgstr "從選單列或你的捷徑開啟 BookOrbit"
+
+#: bookorbit_settings_page.lua
+msgid "Show the file browser"
+msgstr "顯示檔案瀏覽器"
+
+#: bookorbit_settings_page.lua
+msgid "Once, when KOReader starts"
+msgstr "KOReader 啟動時一次"
+
+#: bookorbit_settings_page.lua
+msgid "At startup, and whenever you close a book"
+msgstr "啟動時，以及每次關閉書籍時"
+
+#: bookorbit_settings_page.lua
+msgid "Make BookOrbit home"
+msgstr "將 BookOrbit 設為首頁"
+
+#: bookorbit_settings_page.lua
+msgid "This device has no touchscreen. KOReader's keyboard shortcuts can open BookOrbit: its action is \"BookOrbit: open\"."
+msgstr "此裝置沒有觸控螢幕。KOReader 的鍵盤捷徑可以開啟 BookOrbit：其動作為「BookOrbit: open」。"
+
+#: bookorbit_settings_page.lua
+msgid "Change"
+msgstr "變更"
+
+#: bookorbit_settings_page.lua
+msgid "Pick one"
+msgstr "挑選一個"
+
+#: bookorbit_settings_page.lua
+msgid "Opens BookOrbit from any book"
+msgstr "從任何書開啟 BookOrbit"
+
+#: bookorbit_settings_page.lua
+msgid "Opens BookOrbit from the file browser and from any book"
+msgstr "從檔案瀏覽器和任何書開啟 BookOrbit"
+
+#: bookorbit_settings_page.lua
+msgid "Pick a gesture to open BookOrbit"
+msgstr "挑選開啟 BookOrbit 的手勢"
+
+#: bookorbit_settings_page.lua
+msgid "No shortcut"
+msgstr "沒有捷徑"
+
+#: bookorbit_settings_page.lua
+msgid "Applies after restarting KOReader"
+msgstr "重新啟動 KOReader 後套用"
+
+#: bookorbit_settings_page.lua
+msgid "One tap from KOReader's top menu"
+msgstr "從 KOReader 頂部選單點按一次"
+
+#: bookorbit_settings_page.lua
+msgid "Only under Tools in KOReader's menu"
+msgstr "僅在 KOReader 選單的工具下"
+
+#: bookorbit_settings_page.lua
+msgid "BookOrbit in the menu bar"
+msgstr "選單列中的 BookOrbit"
+
+#: bookorbit_settings_page.lua
+msgid "When KOReader starts"
+msgstr "KOReader 啟動時"
+
+#: bookorbit_settings_page.lua
+msgid "KOReader menu bar"
+msgstr "KOReader 選單列"
+
+#: bookorbit_settings_page.lua
+msgid "Pull when a book opens, push when it closes and on sleep"
+msgstr "開啟書籍時取得，關閉和休眠時推送"
+
+#: bookorbit_settings_page.lua
+msgid "Every few page turns"
+msgstr "每翻幾頁"
+
+#: bookorbit_settings_page.lua
+msgid "Push while reading"
+msgstr "閱讀時推送"
+
+#: bookorbit_settings_page.lua
+msgid "pages"
+msgstr "頁"
+
+#: bookorbit_settings_page.lua
+msgid "Never wake Wi-Fi just to sync"
+msgstr "從不只為同步而喚醒 Wi-Fi"
+
+#: bookorbit_settings_page.lua
+msgid "Skip when offline"
+msgstr "離線時略過"
+
+#: bookorbit_settings_page.lua
+msgid "Bring marks made elsewhere to this device"
+msgstr "將在其他地方做的標記帶到此裝置"
+
+#: bookorbit_settings_page.lua
+msgid "Jump"
+msgstr "跳轉"
+
+#: bookorbit_settings_page.lua
+msgid "Stay"
+msgstr "留下"
+
+#: bookorbit_settings_page.lua
+msgid "BookOrbit is ahead"
+msgstr "BookOrbit 較前面"
+
+#: bookorbit_settings_page.lua
+msgid "Read further elsewhere"
+msgstr "在其他地方讀得更遠"
+
+#: bookorbit_settings_page.lua
+msgid "BookOrbit is behind"
+msgstr "BookOrbit 較後面"
+
+#: bookorbit_settings_page.lua
+msgid "This device read further"
+msgstr "此裝置讀得更遠"
+
+#: bookorbit_settings_page.lua
+msgid "Read further on another device"
+msgstr "在另一台裝置上讀得更遠"
+
+#: bookorbit_settings_page.lua
+msgid "BookOrbit is further behind"
+msgstr "BookOrbit 更落後"
+
+#: bookorbit_settings_page.lua
+msgid "When positions differ"
+msgstr "當位置不同時"
+
+#: bookorbit_settings_page.lua
+msgid "Customize Home"
+msgstr "自訂首頁"
+
+#: bookorbit_settings_page.lua
+msgid "Move, resize, add and remove widgets"
+msgstr "移動、調整大小、新增和移除小工具"
+
+#: bookorbit_settings_page.lua
+msgid "Opens the book when it is on this device"
+msgstr "當書在此裝置上時開啟它"
+
+#: bookorbit_settings_page.lua
+msgid "Shows the book's details"
+msgstr "顯示書的詳細資料"
+
+#: bookorbit_settings_page.lua
+msgid "Tap Continue reading"
+msgstr "點按繼續閱讀"
+
+#: bookorbit_settings_page.lua
+msgid "Ink"
+msgstr "墨水"
+
+#: bookorbit_settings_page.lua
+msgid "Outline"
+msgstr "外框"
+
+#: bookorbit_settings_page.lua
+msgid "Soft"
+msgstr "柔和"
+
+#: bookorbit_settings_page.lua
+msgid "Accents"
+msgstr "強調色"
+
+#: bookorbit_settings_page.lua
+msgid "Tinted"
+msgstr "淡色"
+
+#: bookorbit_settings_page.lua
+msgid "Colour"
+msgstr "色彩"
+
+#: bookorbit_settings_page.lua
+msgid "Replaces your pages with a starter set"
+msgstr "以起始組合取代你的頁面"
+
+#: bookorbit_settings_page.lua
+msgid "Starting layout"
+msgstr "起始版面"
+
+#: bookorbit_settings_page.lua
+msgid "Tile style"
+msgstr "磚塊樣式"
+
+#: bookorbit_settings_page.lua
+msgid "Interface size"
+msgstr "介面大小"
+
+#: bookorbit_settings_page.lua
+msgid "Text and controls across BookOrbit"
+msgstr "BookOrbit 中的文字和控制項"
+
+#: bookorbit_settings_page.lua
+msgid "Back to the starting layout and outline tiles"
+msgstr "回到起始版面和外框磚塊"
+
+#: bookorbit_settings_page.lua
+msgid "Reset Home"
+msgstr "重設首頁"
+
+#: bookorbit_settings_page.lua
+msgid "Look"
+msgstr "外觀"
+
+#: bookorbit_settings_page.lua
+msgid "Download folder"
+msgstr "下載資料夾"
+
+#: bookorbit_settings_page.lua
+msgid "Books you download from BookOrbit are saved here. KOReader uses the same folder for its own downloads."
+msgstr "你從 BookOrbit 下載的書會儲存在這裡。KOReader 也使用相同資料夾存放自己的下載。"
+
+#: bookorbit_settings_page.lua
+msgid "Send no extra headers"
+msgstr "不傳送額外標頭"
+
+#: bookorbit_settings_page.lua
+msgid "Cloudflare Access"
+msgstr "Cloudflare Access"
+
+#: bookorbit_settings_page.lua
+msgid "Service token Client ID and secret"
+msgstr "服務權杖 Client ID 和密鑰"
+
+#: bookorbit_settings_page.lua
+msgid "Client ID"
+msgstr "Client ID"
+
+#: bookorbit_settings_page.lua
+msgid "Client secret"
+msgstr "Client 密鑰"
+
+#: bookorbit_settings_page.lua
+msgid "Access token ID and token"
+msgstr "存取權杖 ID 和權杖"
+
+#: bookorbit_settings_page.lua
+msgid "Pangolin"
+msgstr "Pangolin"
+
+#: bookorbit_settings_page.lua
+msgid "Token ID"
+msgstr "權杖 ID"
+
+#: bookorbit_settings_page.lua
+msgid "Token"
+msgstr "權杖"
+
+#: bookorbit_settings_page.lua
+msgid "Your own header names and values"
+msgstr "你自己的標頭名稱和值"
+
+#: bookorbit_settings_page.lua
+msgid "%1 header"
+msgid_plural "%1 headers"
+msgstr[0] "%1 個標頭"
+
+#: bookorbit_settings_page.lua
+msgid "Not set"
+msgstr "未設定"
+
+#: bookorbit_settings_page.lua
+msgid "Nobody"
+msgstr "沒有人"
+
+#: bookorbit_settings_page.lua
+msgid "Signed in as"
+msgstr "登入身分"
+
+#: bookorbit_settings_page.lua
+msgid "Sign out"
+msgstr "登出"
+
+#: bookorbit_settings_page.lua
+msgid "This device stops syncing until you sign in again"
+msgstr "此裝置會停止同步，直到你再次登入"
+
+#: bookorbit_settings_page.lua
+msgid "Custom headers are only sent to an HTTPS server. Change the server address to start with https:// to add them."
+msgstr "自訂標頭只會傳送至 HTTPS 伺服器。將伺服器位址改為以 https:// 開頭即可新增它們。"
+
+#: bookorbit_settings_page.lua
+msgid "Add header"
+msgstr "新增標頭"
+
+#: bookorbit_settings_page.lua
+msgid "e.g. CF-Access-Client-Id: your-token"
+msgstr "例如 CF-Access-Client-Id: your-token"
+
+#: bookorbit_settings_page.lua
+msgid "%1 is set without %2. Sent as custom headers; check they are correct."
+msgstr "%1 已設定但沒有 %2。已作為自訂標頭傳送；請檢查它們是否正確。"
+
+#: bookorbit_settings_page.lua
+msgid "Sent only to the configured server over HTTPS."
+msgstr "僅透過 HTTPS 傳送至已設定的伺服器。"
+
+#. TRANSLATORS: %1 is the file path and %2 is the required server directive.
+#: bookorbit_settings_page.lua
+msgid "Or copy headers to %1. Start with %2 using the final HTTPS address, then one Name: Value per line. The file is deleted after import."
+msgstr "或將標頭複製到 %1。以 %2 開頭，使用最終 HTTPS 位址，然後每行一個 Name: Value。檔案會在匯入後刪除。"
+
+#: bookorbit_settings_page.lua bookorbit_status_page.lua
+msgid "Matches every book on this device again"
+msgstr "再次配對此裝置上的每本書"
+
+#: bookorbit_settings_page.lua bookorbit_status_page.lua
+msgid "Recheck all books"
+msgstr "重新檢查所有書"
+
+#: bookorbit_settings_page.lua
+msgid "Update to %1"
+msgstr "更新至 %1"
+
+#: bookorbit_settings_page.lua
+msgid "BookOrbit for KOReader"
+msgstr "BookOrbit for KOReader"
+
+#: bookorbit_settings_page.lua
+msgid "Version %1 is ready, you have %2"
+msgstr "版本 %1 已就緒，你的是 %2"
+
+#: bookorbit_settings_page.lua bookorbit_shortcut.lua
+msgid "another action"
+msgstr "另一個動作"
+
+#: bookorbit_settings_page.lua
+msgid "Menu bar only"
+msgstr "僅選單列"
+
+#: bookorbit_settings_page.lua
+msgid "Top-left hold and top-right tap work in books only. Other choices also work in the file browser. Existing actions are named before replacement."
+msgstr "左上角長按和右上角點按僅在書中有效。其他選項在檔案瀏覽器中也有效。取代前會先說明現有動作。"
+
+#: bookorbit_settings_page.lua
+msgid "Choose where to open BookOrbit"
+msgstr "選擇開啟 BookOrbit 的位置"
+
+#: bookorbit_settings_page.lua
+msgid "BookOrbit for KOReader %1"
+msgstr "BookOrbit for KOReader %1"
+
+#: bookorbit_settings_page.lua
+msgid "Start Home from this layout?"
+msgstr "要從此版面開始首頁嗎？"
+
+#: bookorbit_settings_page.lua
+msgid "Your pages are replaced by this layout's pages."
+msgstr "你的頁面會被此版面的頁面取代。"
+
+#: bookorbit_settings_page.lua
+msgid "Reset Home?"
+msgstr "要重設首頁嗎？"
+
+#: bookorbit_settings_page.lua
+msgid "Your pages and tile style go back to how they started."
+msgstr "你的頁面和磚塊樣式會回到最初的樣子。"
+
+#: bookorbit_settings_page.lua
+msgid "Saved headers are removed from this device."
+msgstr "已儲存的標頭會從此裝置移除。"
+
+#: bookorbit_settings_page.lua
+msgid "Turn off the access gate?"
+msgstr "要關閉存取閘道嗎？"
+
+#: bookorbit_settings_page.lua
+msgid "Saved headers are replaced by this gate's fields."
+msgstr "已儲存的標頭會被此閘道的欄位取代。"
+
+#: bookorbit_settings_page.lua
+msgid "Use %1?"
+msgstr "要使用 %1 嗎？"
+
+#: bookorbit_settings_page.lua
+msgid "Add custom header"
+msgstr "新增自訂標頭"
+
+#: bookorbit_settings_page.lua
+msgid "Header name and value"
+msgstr "標頭名稱和值"
+
+#: bookorbit_settings_page.lua
+msgid "That header is managed by BookOrbit."
+msgstr "該標頭由 BookOrbit 管理。"
+
+#: bookorbit_settings_page.lua
+msgid "Enter a non-empty header value."
+msgstr "輸入非空的標頭值。"
+
+#: bookorbit_settings_page.lua
+msgid "Enter as Name: Value (for example CF-Access-Client-Id: token)."
+msgstr "以 Name: Value 格式輸入（例如 CF-Access-Client-Id: token）。"
+
+#: bookorbit_settings_page.lua
+msgid "Format: Header-Name: value"
+msgstr "格式：Header-Name: value"
+
+#: bookorbit_settings_page.lua
+msgid "Saved %1"
+msgstr "已儲存 %1"
+
+#: bookorbit_settings_page.lua
+msgid "Header value"
+msgstr "標頭值"
+
+#: bookorbit_settings_page.lua
+msgid "Removed %1"
+msgstr "已移除 %1"
+
+#: bookorbit_settings_page.lua
+msgid "Sign out of BookOrbit?"
+msgstr "要登出 BookOrbit 嗎？"
+
+#: bookorbit_settings_page.lua
+msgid "This device stops syncing until you sign in again. Books already downloaded stay on it."
+msgstr "此裝置會停止同步，直到你再次登入。已下載的書會留在裝置上。"
+
+#: bookorbit_settings_page.lua
+msgid "%1."
+msgstr "%1。"
+
+#: bookorbit_settings_page.lua
+msgid "Use it"
+msgstr "使用它"
+
+#: bookorbit_settings_page.lua
+msgid "Use this gesture for BookOrbit?"
+msgstr "要將此手勢用於 BookOrbit 嗎？"
+
+#: bookorbit_shortcut.lua
+msgid "In books: hold the top-left corner"
+msgstr "在書中：長按左上角"
+
+#: bookorbit_shortcut.lua
+msgid "Tap the bottom-right corner"
+msgstr "點按右下角"
+
+#: bookorbit_shortcut.lua
+msgid "Two-finger tap, top right"
+msgstr "雙指點按，右上角"
+
+#: bookorbit_shortcut.lua
+msgid "In books: tap the top-right corner"
+msgstr "在書中：點按右上角"
+
+#: bookorbit_shortcut.lua
+msgid "Free"
+msgstr "免費"
+
+#: bookorbit_shortcut.lua
+msgid "Replaces %1"
+msgstr "取代 %1"
+
+#: bookorbit_shortcut.lua
+msgid "Replaces %1 and %2"
+msgstr "取代 %1 和 %2"
+
+#: bookorbit_shortcut.lua
+msgid "In books, replaces %1"
+msgstr "在書中，取代 %1"
+
+#: bookorbit_shortcut.lua
+msgid "In the file browser, replaces %1"
+msgstr "在檔案瀏覽器中，取代 %1"
+
+#: bookorbit_shortcut.lua
+msgid "Opens BookOrbit"
+msgstr "開啟 BookOrbit"
+
+#: bookorbit_signin_page.lua
+msgid "BookOrbit found"
+msgstr "找到 BookOrbit"
+
+#: bookorbit_signin_page.lua
+msgid "No BookOrbit server answered there"
+msgstr "那裡沒有 BookOrbit 伺服器回應"
+
+#: bookorbit_signin_page.lua
+msgid "Test"
+msgstr "測試"
+
+#: bookorbit_signin_page.lua
+msgid "No KOReader login yet?"
+msgstr "尚無 KOReader 登入？"
+
+#: bookorbit_signin_page.lua
+msgid "Scan to create one in BookOrbit on your phone, or open Settings, KOReader on the web."
+msgstr "掃描以在手機上的 BookOrbit 中建立一個，或在網頁上開啟設定、KOReader。"
+
+#: bookorbit_signin_page.lua
+msgid "Create one in BookOrbit on the web: Settings, KOReader."
+msgstr "在網頁版 BookOrbit 中建立一個：設定、KOReader。"
+
+#: bookorbit_signin_page.lua
+msgid "KOReader login"
+msgstr "KOReader 登入"
+
+#: bookorbit_signin_page.lua
+msgid "Password"
+msgstr "密碼"
+
+#: bookorbit_signin_page.lua
+msgid "Sign in"
+msgstr "登入"
+
+#: bookorbit_signin_page.lua bookorbit_waiting_sheet.lua
+msgid "Not now"
+msgstr "現在不要"
+
+#: bookorbit_signin_page.lua
+msgid "Sign in to BookOrbit"
+msgstr "登入 BookOrbit"
+
+#: bookorbit_signin_page.lua
+msgid "Sync progress and highlights, and browse your library"
+msgstr "同步進度和劃線，並瀏覽你的書庫"
+
+#: bookorbit_signin_page.lua
+msgid "The BookOrbit icon stays in KOReader's menu bar, so you can sign in later."
+msgstr "BookOrbit 圖示會留在 KOReader 的選單列中，因此你可以稍後登入。"
+
+#: bookorbit_signin_page.lua
+msgid "Your KOReader login, made in BookOrbit on the web: Settings, KOReader."
+msgstr "你的 KOReader 登入，在網頁版 BookOrbit 中建立：設定、KOReader。"
+
+#: bookorbit_signin_page.lua
+msgid "Next"
+msgstr "下一步"
+
+#: bookorbit_signin_page.lua
+msgid "Something in front of BookOrbit refused the request, such as Cloudflare Access. Check your custom headers."
+msgstr "BookOrbit 前面的某個東西拒絕了要求，例如 Cloudflare Access。請檢查你的自訂標頭。"
+
+#: bookorbit_signin_page.lua
+msgid "Type the server's address first"
+msgstr "請先輸入伺服器位址"
+
+#: bookorbit_signin_page.lua
+msgid "Looking for BookOrbit…"
+msgstr "正在尋找 BookOrbit…"
+
+#: bookorbit_signin_page.lua
+msgid "That address is not a BookOrbit server"
+msgstr "該位址不是 BookOrbit 伺服器"
+
+#: bookorbit_signin_page.lua
+msgid "Could not reach it: %1"
+msgstr "無法連上它：%1"
+
+#: bookorbit_signin_page.lua
+msgid "Signing in…"
+msgstr "登入中…"
+
+#: bookorbit_signin_page.lua
+msgid "That username and password were not accepted. Check your KOReader login in BookOrbit on the web: Settings, KOReader."
+msgstr "該使用者名稱和密碼未被接受。請在網頁版 BookOrbit 中檢查你的 KOReader 登入：設定、KOReader。"
+
+#: bookorbit_status_page.lua
+msgid "Rechecking books…"
+msgstr "正在重新檢查書籍…"
+
+#: bookorbit_status_page.lua
+msgid "Offline: 1 change waiting"
+msgid_plural "Offline: %1 changes waiting"
+msgstr[0] "離線：%1 個變更等待中"
+
+#: bookorbit_status_page.lua
+msgid "Kept on this device and sent when Wi-Fi is back"
+msgstr "保留在此裝置上，Wi-Fi 恢復後傳送"
+
+#: bookorbit_status_page.lua
+msgid "They go out with the next sync"
+msgstr "它們會隨下次同步傳出"
+
+#: bookorbit_status_page.lua
+msgid "Sync now to match the books on this device with your library"
+msgstr "立即同步，將此裝置上的書與你的書庫配對"
+
+#: bookorbit_status_page.lua
+msgid "Everything is synced"
+msgstr "所有內容都已同步"
+
+#: bookorbit_status_page.lua
+msgid "Last sync %1"
+msgstr "上次同步 %1"
+
+#: bookorbit_status_page.lua
+msgid "Last sync %1, %2"
+msgstr "上次同步 %1，%2"
+
+#: bookorbit_status_page.lua bookorbit_sweep.lua
+msgid "books matched"
+msgstr "已配對的書"
+
+#: bookorbit_status_page.lua
+msgid "not in BookOrbit"
+msgstr "不在 BookOrbit 中"
+
+#: bookorbit_status_page.lua
+msgid "waiting to send"
+msgstr "等待傳送"
+
+#: bookorbit_status_page.lua
+msgid "Sync events will show here."
+msgstr "同步事件會顯示在此。"
+
+#: bookorbit_status_page.lua bookorbit_sync_sheet.lua
+msgid "Stop syncing"
+msgstr "停止同步"
+
+#: bookorbit_status_page.lua
+msgid "Connect and sync"
+msgstr "連線並同步"
+
+#: bookorbit_status_page.lua
+msgid "Connection failed"
+msgstr "連線失敗"
+
+#: bookorbit_status_page.lua
+msgid "%1 on %2"
+msgstr "%1，於 %2"
+
+#: bookorbit_status_page.lua
+msgid "Recent activity"
+msgstr "最近活動"
+
+#: bookorbit_status_page.lua
+msgid "Books not in BookOrbit"
+msgstr "不在 BookOrbit 中的書"
+
+#: bookorbit_status_page.lua
+msgid "Some books on this device are not in your BookOrbit library: files copied by hand, or edited since they were downloaded. Recheck all books to try matching them again."
+msgstr "此裝置上的有些書不在你的 BookOrbit 書庫中：手動複製的檔案，或下載後編輯過的檔案。重新檢查所有書以再次嘗試配對它們。"
+
+#: bookorbit_sweep.lua
+msgid "Sync stopped"
+msgstr "同步已停止"
+
+#: bookorbit_sweep.lua
+msgid "What synced so far is kept. The rest syncs next time."
+msgstr "已同步的內容會保留。其餘會在下次同步。"
+
+#: bookorbit_sweep.lua
+msgid "Check your KOReader login in BookOrbit: Settings, KOReader."
+msgstr "在 BookOrbit 中檢查你的 KOReader 登入：設定、KOReader。"
+
+#: bookorbit_sweep.lua
+msgid "Sign-in failed"
+msgstr "登入失敗"
+
+#: bookorbit_sweep.lua
+msgid "BookOrbit sign-in failed"
+msgstr "BookOrbit 登入失敗"
+
+#: bookorbit_sweep.lua
+msgid "BookOrbit is not reachable"
+msgstr "無法連上 BookOrbit"
+
+#: bookorbit_sweep.lua
+msgid "Check the connection and try again."
+msgstr "檢查連線並再試一次。"
+
+#: bookorbit_sweep.lua
+msgid "The server could not finish the sync"
+msgstr "伺服器無法完成同步"
+
+#: bookorbit_sweep.lua
+msgid "Try again in a moment."
+msgstr "稍後再試一次。"
+
+#: bookorbit_sweep.lua
+msgid "Highlights updated: %1 applied, %2 deleted, %3 closed book(s)."
+msgstr "劃線已更新：已套用 %1 個，已刪除 %2 個，%3 本已關閉的書。"
+
+#: bookorbit_sweep.lua
+msgid "Some books failed and will retry on the next sync."
+msgstr "有些書失敗，會在下次同步時重試。"
+
+#: bookorbit_sweep.lua
+msgid "reading events"
+msgstr "閱讀事件"
+
+#: bookorbit_sweep.lua
+msgid "highlights"
+msgstr "劃線"
+
+#: bookorbit_sweep.lua
+msgid "BookOrbit sync: reading local library (%1)"
+msgstr "BookOrbit 同步：正在閱讀本機書庫（%1）"
+
+#: bookorbit_sweep.lua
+msgid "Reading library"
+msgstr "正在閱讀書庫"
+
+#: bookorbit_sweep.lua
+msgid "BookOrbit sync: matching books..."
+msgstr "BookOrbit 同步：正在配對書籍..."
+
+#: bookorbit_sweep.lua
+msgid "Matching books"
+msgstr "正在配對書籍"
+
+#: bookorbit_sweep.lua
+msgid "BookOrbit sync: uploading reading data (%1/%2)"
+msgstr "BookOrbit 同步：正在上傳閱讀資料（%1/%2）"
+
+#: bookorbit_sweep.lua
+msgid "Reading data %1/%2"
+msgstr "閱讀資料 %1/%2"
+
+#: bookorbit_sweep.lua
+msgid "BookOrbit sync: checking books (%1/%2)"
+msgstr "BookOrbit 同步：正在檢查書籍（%1/%2）"
+
+#: bookorbit_sweep.lua
+msgid "Checking %1/%2"
+msgstr "正在檢查 %1/%2"
+
+#: bookorbit_sweep.lua
+msgid "BookOrbit sync: syncing highlights (%1/%2)"
+msgstr "BookOrbit 同步：正在同步劃線（%1/%2）"
+
+#: bookorbit_sweep.lua
+msgid "Highlights %1/%2"
+msgstr "劃線 %1/%2"
+
+#: bookorbit_sweep.lua
+msgid "A sync is already running"
+msgstr "同步已在執行"
+
+#: bookorbit_sweep.lua
+msgid "Syncing this book first. Try again shortly."
+msgstr "正在先同步這本書。請稍後再試。"
+
+#: bookorbit_sweep.lua
+msgid "Sign in to BookOrbit first."
+msgstr "請先登入 BookOrbit。"
+
+#: bookorbit_sweep.lua
+msgid "Rechecking every book against BookOrbit. This may take a while."
+msgstr "正在重新檢查 BookOrbit 的每本書。這可能需要一些時間。"
+
+#: bookorbit_sweep.lua
+msgid "Syncing to BookOrbit. This may take a while on first run."
+msgstr "正在同步至 BookOrbit。首次執行可能需要一些時間。"
+
+#: bookorbit_sync_sheet.lua
+msgid "Rechecking books"
+msgstr "正在重新檢查書籍"
+
+#: bookorbit_sync_sheet.lua
+msgid "Syncing your library"
+msgstr "正在同步你的書庫"
+
+#: bookorbit_sync_sheet.lua
+msgid "Stopping…"
+msgstr "停止中…"
+
+#: bookorbit_text_entry.lua
+msgid "Search books, authors and series"
+msgstr "搜尋書籍、作者和系列"
+
+#: bookorbit_text_entry.lua
+msgid "Recent"
+msgstr "最近"
+
+#: bookorbit_text_pages.lua
+msgid "Nothing to show."
+msgstr "沒有可顯示的內容。"
+
+#: bookorbit_text_pages.lua
+msgid "%1 in this book"
+msgstr "%1 在這本書中"
+
+#: bookorbit_text_pages.lua
+msgid "Genres"
+msgstr "類型"
+
+#: bookorbit_text_pages.lua
+msgid "Tags"
+msgstr "標籤"
+
+#: bookorbit_text_pages.lua
+msgid "No tags on this book yet. Tags added in BookOrbit show here."
+msgstr "這本書尚無標籤。在 BookOrbit 中新增的標籤會顯示在此。"
+
+#: bookorbit_toast.lua
+msgid "Retry"
+msgstr "重試"
+
+#: bookorbit_toast.lua
+msgid "Tap anywhere to stop"
+msgstr "點按任意處停止"
+
+#: bookorbit_toast.lua
+msgid "Tap to stop"
+msgstr "點按停止"
+
+#: bookorbit_update_sheet.lua
+msgid "New version"
+msgstr "新版本"
+
+#: bookorbit_update_sheet.lua
+msgid "BookOrbit server"
+msgstr "BookOrbit 伺服器"
+
+#: bookorbit_update_sheet.lua
+msgid "An update for this plugin"
+msgstr "此外掛的更新"
+
+#: bookorbit_update_sheet.lua
+msgid "It downloads from your BookOrbit server. KOReader then restarts to use it."
+msgstr "它會從你的 BookOrbit 伺服器下載。然後 KOReader 會重新啟動以使用它。"
+
+#: bookorbit_update_sheet.lua
+msgid "Update now"
+msgstr "立即更新"
+
+#: bookorbit_update_sheet.lua
+msgid "%1 KB"
+msgstr "%1 KB"
+
+#: bookorbit_update_sheet.lua
+msgid "Updating to %1"
+msgstr "正在更新至 %1"
+
+#: bookorbit_update_sheet.lua
+msgid "Keep KOReader open until it finishes."
+msgstr "在它完成前保持 KOReader 開啟。"
+
+#: bookorbit_update_sheet.lua
+msgid "BookOrbit %1 is installed"
+msgstr "BookOrbit %1 已安裝"
+
+#: bookorbit_update_sheet.lua
+msgid "KOReader restarts to use it."
+msgstr "KOReader 會重新啟動以使用它。"
+
+#: bookorbit_update_sheet.lua
+msgid "Restart now"
+msgstr "立即重新啟動"
+
+#: bookorbit_update_sheet.lua
+msgid "BookOrbit %1"
+msgstr "BookOrbit %1"
+
+#: bookorbit_update_sheet.lua
+msgid "The update did not finish"
+msgstr "更新未完成"
+
+#: bookorbit_update_sheet.lua
+msgid "Nothing changed: this device still runs the version it had."
+msgstr "沒有任何變更：此裝置仍執行原來的版本。"
+
+#: bookorbit_update_sheet.lua
+msgid "Something went wrong."
+msgstr "出了點問題。"
+
+#: bookorbit_updater.lua
+msgid "Plugin update available: v%1 -> v%2"
+msgstr "外掛更新可用：v%1 -> v%2"
+
+#: bookorbit_updater.lua
+msgid "Installed plugin: v%1 (Check for update)"
+msgstr "已安裝外掛：v%1（檢查更新）"
+
+#: bookorbit_updater.lua
+msgid "Installed plugin: v%1 (Login required)"
+msgstr "已安裝外掛：v%1（需要登入）"
+
+#: bookorbit_updater.lua
+msgid "Could not check for update: %1"
+msgstr "無法檢查更新：%1"
+
+#: bookorbit_updater.lua
+msgid "Checking for an update…"
+msgstr "正在檢查更新…"
+
+#: bookorbit_updater.lua
+msgid "latest plugin version unavailable"
+msgstr "最新外掛版本無法取得"
+
+#: bookorbit_updater.lua
+msgid "Could not determine the latest plugin version from the server."
+msgstr "無法從伺服器判斷最新外掛版本。"
+
+#: bookorbit_updater.lua
+msgid "BookOrbit is up to date, v%1"
+msgstr "BookOrbit 已是最新，v%1"
+
+#: bookorbit_updater.lua
+msgid "An update is already in progress."
+msgstr "更新已在進行中。"
+
+#: bookorbit_updater.lua
+msgid "Cannot find where the plugin is installed."
+msgstr "找不到外掛安裝位置。"
+
+#: bookorbit_updater.lua
+msgid "The server does not have the plugin package available."
+msgstr "伺服器沒有可用的外掛套件。"
+
+#: bookorbit_updater.lua
+msgid "Update failed: %1"
+msgstr "更新失敗：%1"
+
+#: bookorbit_waiting_sheet.lua
+msgid "You asked for this while offline"
+msgid_plural "You asked for these while offline"
+msgstr[0] "你離線時要求了這些"
+
+#: bookorbit_waiting_sheet.lua
+msgid "Download the %1 waiting book?"
+msgid_plural "Download the %1 waiting books?"
+msgstr[0] "要下載 %1 本等待中的書嗎？"
+
+#. TRANSLATORS: Books asked for while the device was offline. %1 is how many.
+#: bookorbit_waiting_sheet.lua
+msgid "Download the waiting book?"
+msgstr "要下載等待中的書嗎？"
+
+#: bookorbit_waiting_sheet.lua
+msgid "and %1 more"
+msgid_plural "and %1 more"
+msgstr[0] "另外還有 %1 個"
+
+#. TRANSLATORS: A button. %1 is how many books it downloads.
+#: bookorbit_waiting_sheet.lua
+msgctxt "Number of books"
+msgid "Download %1"
+msgstr "下載 %1"
+
+#: main.lua
+msgid "Login to BookOrbit"
+msgstr "登入 BookOrbit"
+
+#: main.lua
+msgid "Check the HTTPS address and headers in bookorbit_provision.lua. Settings were unchanged."
+msgstr "檢查 bookorbit_provision.lua 中的 HTTPS 位址和標頭。設定未變更。"
+
+#: main.lua
+msgid "BookOrbit is set up as %1"
+msgstr "BookOrbit 已設定為 %1"
+
+#: main.lua
+msgid "Check bookorbit_headers.txt. No headers were imported."
+msgstr "檢查 bookorbit_headers.txt。沒有匯入標頭。"
+
+#: main.lua
+msgid "Lifecycle sync storage is full. Open BookOrbit diagnostics and reconnect before closing more books."
+msgstr "生命週期同步儲存空間已滿。開啟 BookOrbit 診斷並重新連線，然後再關閉更多書。"
+
+#: main.lua
+msgid "BookOrbit could not save a sync"
+msgstr "BookOrbit 無法儲存同步"
+
+#: main.lua
+msgid "BookOrbit has many pending lifecycle syncs. Reconnect soon to drain them."
+msgstr "BookOrbit 有許多待處理的生命週期同步。請盡快重新連線以處理它們。"
+
+#: main.lua
+msgid "Many syncs are waiting. Reconnect soon"
+msgstr "許多同步正在等待。請盡快重新連線"
+
+#: main.lua
+msgid "Lifecycle sync"
+msgstr "生命週期同步"
+
+#: main.lua
+msgid "Remote book changes are pending until the local book is available."
+msgstr "遠端書籍變更會待處理，直到本機書可用為止。"
+
+#: main.lua
+msgid "A pending lifecycle sync keeps failing and was parked. Use \"Sync this book\" to retry it."
+msgstr "待處理的生命週期同步持續失敗並已擱置。使用「同步這本書」重試它。"
+
+#: main.lua
+msgid "Highlight sync queued"
+msgstr "劃線同步已排入佇列"
+
+#: main.lua
+msgid "Could not identify the open book"
+msgstr "無法識別開啟的書"
+
+#: main.lua
+msgid "Match retry queued"
+msgstr "配對重試已排入佇列"
+
+#: main.lua
+msgid "BookOrbit sync queued"
+msgstr "BookOrbit 同步已排入佇列"
+
+#: main.lua
+msgid "Progress push"
+msgstr "進度推送"
+
+#: main.lua
+msgid "Progress pull"
+msgstr "進度取得"
+
+#: main.lua
+msgid "Highlight sync"
+msgstr "劃線同步"
+
+#: main.lua
+msgid "Open book match"
+msgstr "開啟書籍配對"
+
+#: main.lua
+msgid "Book match recheck"
+msgstr "書籍配對重新檢查"
+
+#: main.lua
+msgid "Library sync"
+msgstr "書庫同步"
+
+#: main.lua
+msgid "Waiting for another sync"
+msgstr "等待另一個同步"
+
+#: main.lua
+msgid "Book sync"
+msgstr "書籍同步"
+
+#: main.lua
+msgid "Could not read this book's data"
+msgstr "無法讀取這本書的資料"
+
+#: main.lua
+msgid "BookOrbit: sync all books"
+msgstr "BookOrbit：同步所有書"
+
+#: main.lua
+msgid "BookOrbit: sync this book"
+msgstr "BookOrbit：同步這本書"
+
+#: main.lua
+msgid "BookOrbit: push progress"
+msgstr "BookOrbit：推送進度"
+
+#: main.lua
+msgid "BookOrbit: pull progress"
+msgstr "BookOrbit：取得進度"
+
+#: main.lua
+msgid "BookOrbit: this book"
+msgstr "BookOrbit：這本書"
+
+#: main.lua
+msgid "BookOrbit: open"
+msgstr "BookOrbit：開啟"
+
+#: main.lua
+msgid "%1 highlight(s) updated"
+msgstr "已更新 %1 個劃線"
+
+#: main.lua
+msgid "%1 bookmark(s) updated"
+msgstr "已更新 %1 個書籤"
+
+#: main.lua
+msgid "Auto sync needs Wi-Fi to turn on by itself"
+msgstr "自動同步需要 Wi-Fi 才能自行開啟"
+
+#: main.lua
+msgid "Open KOReader's Network settings, set 'Action when Wi-Fi is off' to 'Turn on', then turn Auto sync on again."
+msgstr "開啟 KOReader 的網路設定，將「Wi-Fi 關閉時的動作」設定為「開啟」，然後再次開啟自動同步。"
+
+#: main.lua
+msgid "Auto sync off"
+msgstr "自動同步已關閉"
+
+#: main.lua
+msgid "Auto sync on"
+msgstr "自動同步已開啟"

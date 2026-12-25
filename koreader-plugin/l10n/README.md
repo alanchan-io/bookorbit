@@ -22,6 +22,7 @@ The web app is translated separately, in Crowdin; see [LOCALIZATION.md](../../do
 | Spanish  | `es.po`    | Reviewer wanted |
 | Russian  | `ru.po`    | Reviewer wanted |
 | Italian  | `it_IT.po` | Topolynx        |
+| Traditional Chinese (Taiwan) | `zh_TW.po` | alanchan-io |
 
 The Spanish catalog was first translated by zeedif, the Russian one by ezhkov-ph and the Italian by Topolynx.
 
